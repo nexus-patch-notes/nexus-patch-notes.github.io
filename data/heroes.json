@@ -261,12 +261,12 @@
     },
     "Gazlowe": {
         "last_updated": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         },
         "last_changed": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Genji": {
@@ -395,8 +395,8 @@
             "version_number": "2.55.17.97605"
         },
         "last_changed": {
-            "patch_date": "2026-07-20",
-            "version_number": "2.55.17.97605"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Kharazim": {
@@ -511,12 +511,12 @@
     },
     "Medivh": {
         "last_updated": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         },
         "last_changed": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Mei": {
@@ -695,8 +695,8 @@
             "version_number": "2.57.1.98746"
         },
         "last_changed": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Sylvanas": {
@@ -845,8 +845,8 @@
             "version_number": "2.57.1.98746"
         },
         "last_changed": {
-            "patch_date": "2026-11-25",
-            "version_number": "2.57.1.98785"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Xul": {
@@ -885,8 +885,8 @@
             "version_number": "2.55.7.93009"
         },
         "last_changed": {
-            "patch_date": "2025-10-06",
-            "version_number": "2.55.13.95301"
+            "patch_date": "2026-12-07",
+            "version_number": "2.57.1.98858"
         }
     },
     "Zeratul": {
