@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.5" rel="stylesheet"/>
+        <link href="../style.css?v=1.6" rel="stylesheet"/>
         <title>
             Johanna · Nexus Patch Notes
         </title>
@@ -277,7 +277,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="ptr-to-live">
                                 <span class="legend-label">PTR to Live</span>
                             </div>
@@ -470,7 +470,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -1364,7 +1364,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -1408,7 +1408,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -1476,7 +1476,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -1528,7 +1528,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -3000,7 +3000,7 @@
                         </div>
                     </div>
                     <div class="panel-body toggle" data-nosnippet="">
-                        <div class="legend interactive">
+                        <div class="legend">
                             <div class="undocumented">
                                 <span class="legend-label">Undocumented</span>
                             </div>
@@ -6221,20 +6221,6 @@
         th.textContent = th.textContent
         .toLowerCase()
         .replace(/\b\w/g, c => c.toUpperCase());
-    });
-    </script>
-    <script>
-        const legendClasses = ['ptr-to-live', 'reverted', 'undocumented'];
-
-    legendClasses.forEach(cls => {
-        const legendItems = document.querySelectorAll(`.legend .${cls}`);
-
-        legendItems.forEach((item, index) => {
-            item.addEventListener('click', () => {
-                const nextItem = legendItems[index + 1] || legendItems[0];
-                nextItem.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
     });
     </script>
     <script>
