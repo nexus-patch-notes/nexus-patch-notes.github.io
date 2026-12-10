@@ -785,59 +785,28 @@ th .sort-icon {
     background-color: var(--color-ceramic);
 }
 
-.guide-card {
-    gap: 2px;
-    margin-left: 4px;
-}
-
-.home-card,
-.partner-card {
-    gap: 2px;
-}
-
-.patch-card {
-    gap: 5px;
-}
-
-.home-card,
-.guide-card,
-.partner-card,
+.link-card,
 .patch-card {
     display: flex;
     align-items: center;
+    gap: 5px;
     width: max-content;
     font-variant-caps: small-caps;
     text-decoration: none;
+    color: rgb(255, 255, 255);
 }
 
-.home-card.interactive,
-.guide-card.interactive,
-.partner-card.interactive,
+.link-card.interactive,
 .patch-card.interactive {
     color: var(--color-cyan);
 }
 
-.home-card:not(.interactive),
-.guide-card:not(.interactive),
-.partner-card:not(.interactive),
-.patch-card:not(.interactive) {
-    color: rgb(255, 255, 255) !important;
-}
-
-.guide-logo {
-    width: 42px;
-}
-
-.home-card.interactive:hover,
-.guide-card.interactive:hover,
-.partner-card.interactive:hover,
+.link-card.interactive:hover,
 .patch-card.interactive:hover {
     color: var(--color-azure);
 }
 
-.home-card.interactive>h4,
-.guide-card.interactive>h4,
-.partner-card.interactive>h4 {
+.link-card.interactive>h4 {
     display: none;
 }
 
@@ -872,9 +841,7 @@ th .sort-icon {
     width: 20px;
 }
 
-.home-card.interactive:hover>.svg,
-.guide-card.interactive:hover>.svg,
-.partner-card.interactive:hover>.svg,
+.link-card.interactive:hover>.svg,
 .patch-card.interactive:hover>.svg,
 .svg.hover:hover {
     filter: /* Change SVG from black to #0090ff */
@@ -981,9 +948,7 @@ input[type="checkbox"]:checked::before {
 }
 
 @media only screen and (min-width: 770px) {
-    .home-card.interactive>img:hover+h4,
-    .guide-card.interactive>img:hover+h4,
-    .partner-card.interactive>img:hover+h4 {
+    .link-card.interactive>img:hover+h4 {
         display: block;
     }
 }
