@@ -61,8 +61,8 @@
     },
     "Artanis": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2022-03-29",
+            "version_number": "2.55.2.87774"
         },
         "last_changed": {
             "patch_date": "2026-11-23",
@@ -361,8 +361,8 @@
     },
     "Junkrat": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2024-05-21",
+            "version_number": "2.55.5.92264"
         },
         "last_changed": {
             "patch_date": "2026-11-23",
@@ -381,8 +381,8 @@
     },
     "Kel'Thuzad": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2021-09-27",
+            "version_number": "2.54.4.86223"
         },
         "last_changed": {
             "patch_date": "2025-09-30",
@@ -411,8 +411,8 @@
     },
     "Leoric": {
         "last_updated": {
-            "patch_date": "2024-05-21",
-            "version_number": "2.55.5.92264"
+            "patch_date": "2021-08-20",
+            "version_number": "2.54.3.85894"
         },
         "last_changed": {
             "patch_date": "2026-07-20",
@@ -591,8 +591,8 @@
     },
     "Probius": {
         "last_updated": {
-            "patch_date": "2024-05-21",
-            "version_number": "2.55.5.92264"
+            "patch_date": "2022-02-01",
+            "version_number": "2.55.1.87306"
         },
         "last_changed": {
             "patch_date": "2026-07-20",
@@ -621,8 +621,8 @@
     },
     "Raynor": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2024-08-12",
+            "version_number": "2.55.6.92665"
         },
         "last_changed": {
             "patch_date": "2025-12-01",
@@ -881,8 +881,8 @@
     },
     "Zarya": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2024-08-12",
+            "version_number": "2.55.6.92665"
         },
         "last_changed": {
             "patch_date": "2026-12-07",
@@ -891,12 +891,12 @@
     },
     "Zeratul": {
         "last_updated": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2024-05-21",
+            "version_number": "2.55.5.92264"
         },
         "last_changed": {
-            "patch_date": "2024-10-14",
-            "version_number": "2.55.7.93009"
+            "patch_date": "2024-05-21",
+            "version_number": "2.55.5.92264"
         }
     },
     "Zul'jin": {
