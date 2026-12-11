@@ -66363,7 +66363,7 @@
                 </div>
             </div>
             <div id="tab-content2" style="display: none;">
-                <input class="input-box" id="HeroesInput" onkeyup="SearchHeroes()" placeholder="Search" type="text">
+                <input class="input-box" id="HeroesInput" onkeyup="SearchHeroes()" placeholder="Search by Name, Acronym, or Role" type="text">
                     <table class="links-table unselectable text-shadow" id="HeroesTable">
                         <tr class="header">
                             <td class="column1">
@@ -69644,7 +69644,7 @@
                 </input>
             </div>
             <div id="tab-content3" style="display: none;">
-                <input class="input-box" id="BattlegroundsInput" onkeyup="SearchBattlegrounds()" placeholder="Search" type="text">
+                <input class="input-box" id="BattlegroundsInput" onkeyup="SearchBattlegrounds()" placeholder="Search by Name" type="text">
                     <table class="links-table unselectable text-shadow" id="BattlegroundsTable">
                         <tr class="header">
                             <td class="column1">
@@ -70321,23 +70321,39 @@
     </script>
     <script>
         function SearchHeroes() {
-        var input, filter, table, tr, td, i, txtValue;
-        input = document.getElementById("HeroesInput");
-        filter = input.value.toUpperCase().replace("ú","u").replaceAll("-","").replaceAll("'","").replaceAll(".","");
-        table = document.getElementById("HeroesTable");
-        tr = table.getElementsByTagName("tr");
+        const aliases = {
+            bw: "Brightwing",
+            dc: "Deckard",
+            dw: "Deathwing",
+            gd: "Gul'dan",
+            gm: "Greymane",
+            jr: "Junkrat",
+            kt: "Kael'thas",
+            ktz: "Kel'Thuzad",
+            lm: "Li-Ming",
+            mg: "Mal'Ganis",
+            tlv: "The Lost Vikings",
+            wm: "Whitemane",
+            zj: "Zul'jin"
+        };
 
-        for (i = 1; i < tr.length; i++) {
-            td = tr[i].getElementsByTagName("td")[1];
-            content = td.textContent.replace("ú","u").replaceAll("-","").replaceAll("'","").replaceAll(".","");
-            if (td) {
-                txtValue = content || td.innerText;
-                if (txtValue.toUpperCase().indexOf(filter) > -1) {
-                    tr[i].style.display = "";
-                } else {
-                    tr[i].style.display = "none";
-                }
-            }
+        const normalize = text => text
+            .normalize("NFD")
+            .replace(/[̀-ͯ]/g, "")  // strips accents (ú -> u)
+            .replace(/[-'.]/g, "")            // strips - ' .
+            .toUpperCase();
+
+        const typed = normalize(document.getElementById("HeroesInput").value.trim());
+        const alias = aliases[typed.toLowerCase()];
+        const filter = alias ? normalize(alias) : typed;
+
+        const tr = document.getElementById("HeroesTable").getElementsByTagName("tr");
+        const columns = [1, 2];
+
+        for (let i = 1; i < tr.length; i++) {
+            const td = tr[i].getElementsByTagName("td");
+            const match = columns.some(c => td[c] && normalize(td[c].textContent).includes(filter));
+            tr[i].style.display = match ? "" : "none";
         }
     }
     </script>
