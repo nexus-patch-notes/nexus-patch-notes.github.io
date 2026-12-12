@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2024-12-13 Hotfix · Nexus Patch Notes
         </title>
@@ -102,13 +102,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing D.Va's Target Locked to be refreshed by Defense Matrix
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing D.Va's Target Locked to be refreshed by Defense Matrix
                 cast by a different D.Va than applied Target Locked.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -124,20 +128,24 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing the Critical Strike's remaining duration of Samuro's
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing the Critical Strike's remaining duration of Samuro's
                 Mirror Image to not match the Critical Strike's remaining duration of Samuro when created or when Image
                 Transmission is used.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing Samuro's Way of Illusion to not be replicated on Mirror
+                                            <li><span class="undocumented">Fixed an issue causing Samuro's Way of Illusion to not be replicated on Mirror
                 Images if selected while Mirror Images are already active.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing the Quest stacks of Samuro's Way of Illusion on Mirror
+                                            <li><span class="undocumented">Fixed an issue causing the Quest stacks of Samuro's Way of Illusion on Mirror
                 Images to be increased by 1 when created or when Image Transmission is used.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing the Quests stacks of Samuro's Way of Illusion to be
+                                            <li><span class="undocumented">Fixed an issue causing the Quests stacks of Samuro's Way of Illusion to be
                 granted when hitting non-Heroes with Critical Strike active.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -176,7 +184,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

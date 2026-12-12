@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2018-02-14 Hotfix · Nexus Patch Notes
         </title>
@@ -105,15 +105,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue preventing certain cleave attacks, such as Malthael's Basic Attacks and Xul's Cursed Strikes,
             from removing stacks of Genji's Dodge.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -129,14 +133,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The Wintermute Talent now correctly causes Jaina's Water Elemental to mimic her Basic Abilities.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -151,14 +159,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The Galloping Gait Talent no longer grants a permanent Movement Speed bonus.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -173,17 +185,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Casting Spirit of Vengeance just as a Core is destroyed will no longer cause the Spirit to cease animating.
         </li>
-                                        <li>
+                                            <li>
             Activating Naisha's Memento will now correctly display an icon indicating its duration in the buff bar.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -198,14 +214,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue causing Holo Decoys to deal slightly more damage than intended after learning Lethal Decoy.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -220,14 +240,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The Rising Storm Talent will no longer increase Lightning Shield's damage versus non-Heroic enemies.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -242,14 +266,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The Stalwart Angel Talent's tooltip now displays the correct values for its duration and Armor bonus.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -288,7 +316,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

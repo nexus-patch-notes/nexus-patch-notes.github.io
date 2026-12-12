@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2026-08-12 Hotfix · Nexus Patch Notes
         </title>
@@ -102,14 +102,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Slaphatur now displays as a critical hit.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -125,15 +129,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Cleansing Flame
                 to not provide Stasis frames at the correct time.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -148,15 +156,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Once Again the First Time to provide
                 a lower bonus for Echo mimic Sand Blast damage than Echo mimic Basic Attacks damage.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -171,19 +183,23 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Thing of the Deep to not give
                 any Reward if picked when already having enough stacks.</span>
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Vile Infection to not give
                 any Reward if picked when already having enough stacks.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -198,15 +214,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing the damage over time from Explosive Rune
                 in Molten Core to not behave as a damage over time effect.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -245,7 +265,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

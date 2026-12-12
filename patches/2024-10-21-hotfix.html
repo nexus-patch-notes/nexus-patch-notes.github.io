@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2024-10-21 Hotfix · Nexus Patch Notes
         </title>
@@ -102,13 +102,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue with Blaze's Basic Attack damage not being increased
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue with Blaze's Basic Attack damage not being increased
                 from 55 to 60.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -124,13 +128,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Chen's Storm Earth Fire to register a Spirit being slain
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Chen's Storm Earth Fire to register a Spirit being slain
                 twice when only one died.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -145,13 +153,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Diablo's Apocalypse warning visuals to not match the
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Diablo's Apocalypse warning visuals to not match the
                 affected area.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -166,13 +178,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Thrall's Spirit Shield to grant less Armor after
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Thrall's Spirit Shield to grant less Armor after
                 activation.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -211,7 +227,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

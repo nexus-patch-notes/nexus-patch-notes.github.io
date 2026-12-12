@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2016-03-16 Live · Nexus Patch Notes
         </title>
@@ -105,17 +105,20 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             Health increased from 1,273 (+4% per level) to 1,350 (+4% per level)
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 2.65 per second (+4% per level) to 2.81 per second (+4% per level)
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Snipe (Q)
@@ -138,7 +141,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Pinning Show (W)
@@ -158,16 +161,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We have been giving Nova slow and steady buffs in order to increase her viability without pushing her burst
+                                            We have been giving Nova slow and steady buffs in order to increase her viability without pushing her burst
         damage to uncomfortable levels. Each round of changes has shown us positive results—albeit not large ones. A
         lower cooldown on Snipe and a stronger slow on Pinning Shot should help Nova players secure kills more
         frequently while also helping her to contribute more during engagements and skirmishes.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -183,11 +187,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Ancestral Healing (R)
@@ -199,16 +206,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Rehgar is too hard to kill for how much value he brings to the table. Adding more counterplay options for
+                                            Rehgar is too hard to kill for how much value he brings to the table. Adding more counterplay options for
         Ancestral Healing should help to trim down the frustrating moments when you can't seem to catch the Shaman. We
         also wanted to do this without nerfing Rehgar's Ghost Wolf form, which could cause his playstyle to feel less
         active.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -223,14 +231,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             Basic Attack damage reduced from 115 (+4% per level) to 104 (+4% per level)
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Raise Skeleton (Trait)
@@ -255,7 +266,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Spectral Scythe (Q)
@@ -270,7 +281,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Cursed Strikes (W)
@@ -282,15 +293,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Xul deals way too much damage for the amount of utility he has in his kit, and his pushing Talents are vastly
+                                            Xul deals way too much damage for the amount of utility he has in his kit, and his pushing Talents are vastly
         outperforming their competitors. He also has the highest win-rate currently and it's still climbing, so we
         needed to be pretty heavy-handed with these nerfs.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -329,7 +341,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

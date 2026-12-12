@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2022-07-12 Live · Nexus Patch Notes
         </title>
@@ -87,17 +87,21 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Updates
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>
+                                <div class="updates-section">
+                                    <ul>
+                                        <li>
             Hero Rotation will update every 1st, 8th, 15th, and 22nd of every month.
         </li>
-                                    <li>
+                                        <li>
             Each new Season will now have 4 New Seasonal Quests for new Ranked Season.
         </li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -135,7 +139,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

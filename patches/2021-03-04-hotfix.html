@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2021-03-04 Hotfix · Nexus Patch Notes
         </title>
@@ -102,13 +102,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li class="undocumented">Fixed an issue causing the passive Health cost reduction from Lifeblossom would not
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li class="undocumented">Fixed an issue causing the passive Health cost reduction from Lifeblossom would not
             properly apply.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -124,16 +128,20 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li class="undocumented">Fixed an issue causing Dishonorable Discharge to gain Quest progress from
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li class="undocumented">Fixed an issue causing Dishonorable Discharge to gain Quest progress from
             subsequent Lightning Rod strikes after the third strike against non-Heroes.</li>
-                                        <li class="undocumented">Fixed an issue causing Dishonorable Discharge's damage bonus
+                                            <li class="undocumented">Fixed an issue causing Dishonorable Discharge's damage bonus
             to be multiplicative with Lightning Rod's bonus damage to Minions and Mercenaries.</li>
-                                        <li class="undocumented">Fixed an issue causing Frequent Flyer to not display the cooldown in its tooltip.</li>
-                                    </ul>
+                                            <li class="undocumented">Fixed an issue causing Frequent Flyer to not display the cooldown in its tooltip.</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -148,14 +156,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li class="undocumented">Fixed an issue causing Durance of Hatred to have a reduced cast time.</li>
-                                        <li class="undocumented">Fixed an issue where Skull Missile would not be affected by
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li class="undocumented">Fixed an issue causing Durance of Hatred to have a reduced cast time.</li>
+                                            <li class="undocumented">Fixed an issue where Skull Missile would not be affected by
             Basic Ability cooldown reduction effects.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -170,15 +182,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li class="undocumented">Fixed an issue causing Tyrael to get Death Timer reduction
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li class="undocumented">Fixed an issue causing Tyrael to get Death Timer reduction
             for damaging non-Heroes with Archangel's Wrath.</li>
-                                        <li class="undocumented">Fixed an issue causing Bound By Law to heal
+                                            <li class="undocumented">Fixed an issue causing Bound By Law to heal
             Tyrael for damaging non-Heroes.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -217,7 +233,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2023-09-23 Hotfix · Nexus Patch Notes
         </title>
@@ -87,19 +87,23 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <p>
-                                    <span style="color:#9900ff;">
+                                <div class="bug-fixes-section">
+                                    <p>
+                                        <span style="color:#9900ff;">
             <strong>
                 Interface
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li><span class="undocumented">Fixed a typo in the Battlegrounds list for Storm League.</span></li>
-                                </ul>
+                                    </p>
+                                    <ul>
+                                        <li><span class="undocumented">Fixed a typo in the Battlegrounds list for Storm League.</span></li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -117,13 +121,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Alextrasza's Dragon Scales to be temporarily disabled
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Alextrasza's Dragon Scales to be temporarily disabled
                 after activation when Rooted, Stunned, or Silenced.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -138,13 +146,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Brightwing to be able to cast Phase Shift on allied
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Brightwing to be able to cast Phase Shift on allied
                 Hero in Stasis.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -159,13 +171,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue that prevented Johanna from healing Invulnerable allied
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue that prevented Johanna from healing Invulnerable allied
                 Heroes with Heaven's Fury.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -180,13 +196,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Tychus's Armor Piercing Rounds to display in the
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Tychus's Armor Piercing Rounds to display in the
                 Status Bar of enemy Heroes hit.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -225,7 +245,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2026-09-29 Hotfix · Nexus Patch Notes
         </title>
@@ -92,14 +92,18 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Updates
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>
+                                <div class="updates-section">
+                                    <ul>
+                                        <li>
             Fixed an issue where some players who bought the pre-purchase bundle didn't receive Xal'atath.
         </li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -117,17 +121,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">
                 Fixed an issue that caused Wrath of Heaven's full Spell Power bonus
                 to not apply to healing.
             </span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -143,16 +151,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -172,43 +183,48 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an exploit with Void Eruption.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue causing the Void Portal from Rift Invasion to lose Health.
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">
                 Fixed an issue causing the damage from Harbinger's Consumption to not scale with levels.
             </span>
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">
                 Fixed an issue causing Void Summoner to spawn the Void Minion away from Xal'atath's position.
             </span>
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">
                 Fixed an issue causing the inner radius of Shadow Mark to be 55% bigger than intended.
             </span>
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">
                 Fixed an issue causing various voice lines to not play.
             </span>
         </li>
-                                        <li>
+                                            <li>
             Adjusted colors on Dark Heart to make visibility clearer for enemies.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -247,7 +263,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

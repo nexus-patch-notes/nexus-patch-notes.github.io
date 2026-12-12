@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2022-05-11 Hotfix · Nexus Patch Notes
         </title>
@@ -87,16 +87,20 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>Fixed a few tooltip descriptions in Italian language.</li>
-                                    <li>Fixed the description for the 6 Year Anniversary Spray.</li>
-                                    <li>The 6.5 Year Banner is now properly awarded along with other 6 Year Anniversary rewards.</li>
-                                    <li>The Battle Ready Li-Ming Spray is now properly functioning in game when equipped in a Hero's loadout.</li>
-                                    <li>Fixed an issue where the Classic 2021 Emoji Pack is not showing properly.</li>
-                                </ul>
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li>Fixed a few tooltip descriptions in Italian language.</li>
+                                        <li>Fixed the description for the 6 Year Anniversary Spray.</li>
+                                        <li>The 6.5 Year Banner is now properly awarded along with other 6 Year Anniversary rewards.</li>
+                                        <li>The Battle Ready Li-Ming Spray is now properly functioning in game when equipped in a Hero's loadout.</li>
+                                        <li>Fixed an issue where the Classic 2021 Emoji Pack is not showing properly.</li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -114,12 +118,16 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Hanzo's Scatter Shot now ricochets as intended from all sides in Alterac Pass.</li>
-                                    </ul>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Hanzo's Scatter Shot now ricochets as intended from all sides in Alterac Pass.</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -135,12 +143,16 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Desert Adept Shaman Rehgar Skin now properly shows in game.</li>
-                                    </ul>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Desert Adept Shaman Rehgar Skin now properly shows in game.</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -155,14 +167,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Sylvanas's Wailing Arrow with Deafening Blast is now effective as the graphical indicator radius shows.</li>
-                                        <li>Sylvanas's Overwhelming Affliction is now properly applied to a secondary target getting 3 stacks from
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Sylvanas's Wailing Arrow with Deafening Blast is now effective as the graphical indicator radius shows.</li>
+                                            <li>Sylvanas's Overwhelming Affliction is now properly applied to a secondary target getting 3 stacks from
             the Withering Fire applying stacks from Remorseless.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -201,7 +217,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

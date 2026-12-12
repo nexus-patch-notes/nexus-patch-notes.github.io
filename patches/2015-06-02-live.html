@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2015-06-02 Live · Nexus Patch Notes
         </title>
@@ -105,61 +105,65 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Johanna, Crusader of Zakarum,
+                                    <div class="releases-section">
+                                        <p>
+                                            Johanna, Crusader of Zakarum,
                 has been added to the Nexus and is now available for play!
                 Read on for a brief overview of her Abilities.
-                                    </p>
-                                    <p>
-                                        <strong><span style="color:#9900ff;">Trait</span></strong>
-                                    </p>
-                                    <ul>
-                                        <li><strong><span style="color:#0099ff;">Iron Skin (D)</span></strong>
+                                        </p>
+                                        <p>
+                                            <strong><span style="color:#9900ff;">Trait</span></strong>
+                                        </p>
+                                        <ul>
+                                            <li><strong><span style="color:#0099ff;">Iron Skin (D)</span></strong>
                         <ul>
                                 <li>Become Unstoppable and gain a Shield that absorbs damage for 4 seconds.</li>
                         </ul>
                 </li>
-                                    </ul>
-                                    <p>
-                                        <strong><span style="color:#9900ff;">Basic Abilities</span></strong>
-                                    </p>
-                                    <ul>
-                                        <li><strong><span style="color:#0099ff;">Punish (Q)</span></strong>
+                                        </ul>
+                                        <p>
+                                            <strong><span style="color:#9900ff;">Basic Abilities</span></strong>
+                                        </p>
+                                        <ul>
+                                            <li><strong><span style="color:#0099ff;">Punish (Q)</span></strong>
                         <ul>
                                 <li>Deal damage and slow enemies by 60%, decaying over 2 seconds.</li>
                         </ul>
                 </li>
-                                        <li><strong><span style="color:#0099ff;">Condemn (W)</span></strong>
+                                            <li><strong><span style="color:#0099ff;">Condemn (W)</span></strong>
                         <ul>
                                 <li>After a 1 second delay, you pull nearby enemies toward you, stunning them and dealing damage.</li>
                         </ul>
                 </li>
-                                        <li><strong><span style="color:#0099ff;">Shield Glare (E)</span></strong>
+                                            <li><strong><span style="color:#0099ff;">Shield Glare (E)</span></strong>
                         <ul>
                                 <li>Deal damage to enemies and cause them to miss their next 2 Basic Attacks within 4 seconds.</li>
                         </ul>
                 </li>
-                                    </ul>
-                                    <p>
-                                        <strong><span style="color:#9900ff;">Heroic Abilities</span></strong>
-                                    </p>
-                                    <ul>
-                                        <li><strong><span style="color:#0099ff;">Falling Sword (R)</span></strong>
+                                        </ul>
+                                        <p>
+                                            <strong><span style="color:#9900ff;">Heroic Abilities</span></strong>
+                                        </p>
+                                        <ul>
+                                            <li><strong><span style="color:#0099ff;">Falling Sword (R)</span></strong>
                         <ul>
                                 <li>You leap toward an area. While in the air, you can steer the landing location by moving. You land
                                         after 2 seconds, dealing damage to nearby enemies and knocking them into the air.</li>
                         </ul>
                 </li>
-                                        <li><strong><span style="color:#0099ff;">Blessed Shield (R)</span></strong>
+                                            <li><strong><span style="color:#0099ff;">Blessed Shield (R)</span></strong>
                         <ul>
                                 <li>Deal damage and stun the first enemy hit for 2 seconds. Blessed Shield then bounces to 2 nearby
                                         enemies, dealing half damage and stunning them for 1 second.</li>
                         </ul>
                 </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -198,7 +202,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

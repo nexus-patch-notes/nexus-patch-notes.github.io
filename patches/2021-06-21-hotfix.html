@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2021-06-21 Hotfix · Nexus Patch Notes
         </title>
@@ -102,13 +102,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing the Waygate Entrance on Towers of Doom
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing the Waygate Entrance on Towers of Doom
                 to be hit by area of effect and skillshot Abilities.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -127,13 +131,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">The tooltip for Muradin's Sledgehammer no longer mentions extra stacks for
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">The tooltip for Muradin's Sledgehammer no longer mentions extra stacks for
                 It's Hammer Time.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -148,18 +156,22 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Stukov's Fetid Touch now has sounds and animations previously used by Spine
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Stukov's Fetid Touch now has sounds and animations previously used by Spine
                 Launcher.</span></li>
-                                        <li><span class="undocumented">Stukov's It Hungers now resets its counter when Lurking Arm is cast.</span></li>
-                                        <li><span class="undocumented">Stukov's Reactive Ballistospores cooldown is no longer increased by the number of
+                                            <li><span class="undocumented">Stukov's It Hungers now resets its counter when Lurking Arm is cast.</span></li>
+                                            <li><span class="undocumented">Stukov's Reactive Ballistospores cooldown is no longer increased by the number of
                 seconds equal to your Death Timer.</span></li>
-                                        <li><span class="undocumented">Stukov's Bio-Kill Switch now has a 0.0625 second cooldown between uses.</span>
+                                            <li><span class="undocumented">Stukov's Bio-Kill Switch now has a 0.0625 second cooldown between uses.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -198,7 +210,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2014-10-07 Alpha · Nexus Patch Notes
         </title>
@@ -105,16 +105,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Anub'arak, Traitor King,
+                                    <div class="releases-section">
+                                        <p>
+                                            Anub'arak, Traitor King,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#9900ff;"><strong>Trait</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#9900ff;"><strong>Trait</strong></span>
             <ul>
                 <li><span style="color:#0099ff;"><strong>Scarab Host (D)</strong></span>
                     <ul>
@@ -123,9 +126,9 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <ul>
-                                        <li><span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
+                                        </ul>
+                                        <ul>
+                                            <li><span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
             <ul>
                 <li><span style="color:#0099ff;"><strong>Impale (Q)</strong></span>
                     <ul>
@@ -145,9 +148,9 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <ul>
-                                        <li><span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
+                                        </ul>
+                                        <ul>
+                                            <li><span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
             <ul>
                 <li><span style="color:#0099ff;"><strong>Locust Swarm (R)</strong></span>
                     <ul>
@@ -162,10 +165,11 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <!-- <p><a href="https://news.blizzard.com/en-us/heroes-of-the-storm/16071432">Check out Anub'arak's
+                                        </ul>
+                                        <!-- <p><a href="https://news.blizzard.com/en-us/heroes-of-the-storm/16071432">Check out Anub'arak's
             Hero Week blog</a> for much more information on this vengeful new Warrior Hero.
     </p> -->
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -181,16 +185,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Azmodan, Lord of Sin,
+                                    <div class="releases-section">
+                                        <p>
+                                            Azmodan, Lord of Sin,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #9900ff;">
                 <strong>
                     Trait
@@ -211,9 +218,9 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <ul>
-                                        <li>
+                                        </ul>
+                                        <ul>
+                                            <li>
             <span style="color: #9900ff;">
                 <strong>
                     Basic Abilities
@@ -258,9 +265,9 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <ul>
-                                        <li>
+                                        </ul>
+                                        <ul>
+                                            <li>
             <span style="color: #9900ff;">
                 <strong>
                     Heroic Abilities
@@ -293,8 +300,9 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <div style="text-align: center;">
+                                        </ul>
+                                        <div style="text-align: center;">
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -334,7 +342,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

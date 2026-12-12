@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2018-02-09 Live · Nexus Patch Notes
         </title>
@@ -105,32 +105,35 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Stats
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Basic Attack Damage reduced from 162 to 150
         </li>
-                                        <li>
+                                            <li>
             Base Maximum Health increased from 2150 to 2236
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 4.48 to 4.66
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Abilities
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Fan of Knives (Q)
@@ -142,7 +145,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Vault of the Wardens (D)
@@ -154,14 +157,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Level 1
@@ -178,7 +181,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Level 16
@@ -198,21 +201,22 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Maiev has arrived in the Nexus and seems to be obliterating her foes (as she should) but is slightly deadlier
+                                            Maiev has arrived in the Nexus and seems to be obliterating her foes (as she should) but is slightly deadlier
         than we intended. The Warden's survivability is currently too high, which allows her to get tons of resets on
         Fan of Knives while ignoring enemy threats. To address this, we're removing her armor gain from Vault of the
         Wardens, while slightly lowering her damage output so that she has to stick around in the fight a little longer
         to take down her opponents. After these changes, we'll continue to keep an eye on Maiev to be sure that she has
         enough survivability to perform her melee Assassin role, without it feeling like her enemies have little-to-no
         options for counterplay
-                                    </blockquote>
-                                    <p style="text-align: center;">
-                                    </p>
+                                        </blockquote>
+                                        <p style="text-align: center;">
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -251,7 +255,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

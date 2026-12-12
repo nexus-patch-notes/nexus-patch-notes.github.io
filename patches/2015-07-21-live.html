@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2015-07-21 Live · Nexus Patch Notes
         </title>
@@ -105,37 +105,40 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Leoric, The Skeleton King,
+                                    <div class="releases-section">
+                                        <p>
+                                            Leoric, The Skeleton King,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Trait</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Undying</strong></span>
+                                        </p>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Trait</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Undying</strong></span>
             <ul>
                 <li>Become a ghost when you die, regenerating Health over time, and
                     resurrecting upon reaching full Health. Your Abilities don't deal damage while in ghost form,
                     but can still heal.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Skeletal Swing (Q)</strong></span>
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Skeletal Swing (Q)</strong></span>
             <ul>
                 <li>Swing your mace in front of you, dealing damage and slowing enemies by
                     40% for 2.5 seconds. Deals double damage to all non-Heroic sources.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Drain Hope (W)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Drain Hope (W)</strong></span>
             <ul>
                 <li>Grab an enemy Hero's soul for up to 4 seconds, dealing up to 25% of
                     their maximum Health as damage and healing you for up to 25% of your maximum Health, so long as
@@ -143,30 +146,31 @@
                 </li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Wraith Walk (E)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Wraith Walk (E)</strong></span>
             <ul>
                 <li>Separate from your body, becoming Unstoppable and gaining Movement
                     Speed, accelerating up to 50% over 2.5 seconds. Your body jumps to your wraith when Wraith Walk
                     ends or is canceled.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Entomb (R)</strong></span>
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Entomb (R)</strong></span>
             <ul>
                 <li>Create an unpathable tomb in front of you for 4 seconds</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>March of the Black King (R)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>March of the Black King (R)</strong></span>
             <ul>
                 <li>Become Unstoppable and swing your mace three times, dealing damage and
                     healing you for 7% of your maximum Health for each enemy Hero hit.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -205,7 +209,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

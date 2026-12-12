@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2026-04-21 Hotfix · Nexus Patch Notes
         </title>
@@ -97,19 +97,23 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Accumulating Flame to only grant
                 bonus stacks from Hero Takedowns when the killer is a Hero.</span>
         </li>
-                                        <li><span class="undocumented">Fixed an issue causing Accumulating Flame to grant stacks
+                                            <li><span class="undocumented">Fixed an issue causing Accumulating Flame to grant stacks
                 before dealing damage.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing Accumulating Flame to not grant
+                                            <li><span class="undocumented">Fixed an issue causing Accumulating Flame to not grant
                 stacks if the target dies to Breath of Fire's initial damage.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -124,19 +128,23 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Hinterland Blast
                 to deal 0 damage.</span>
         </li>
-                                        <li>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Frequent Flyer
                 to give stacks from dying Clones.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -175,7 +183,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

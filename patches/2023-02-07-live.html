@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2023-02-07 Live · Nexus Patch Notes
         </title>
@@ -92,16 +92,19 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Updates
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                 </h3>
-                                <p>
-                                    <strong style="color: rgb(153, 0, 255);">
+                                <div class="updates-section">
+                                    <p>
+                                        <strong style="color: rgb(153, 0, 255);">
             Map Rotation
         </strong>
-                                </p>
-                                <ul>
-                                    <li>
+                                    </p>
+                                    <ul>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Ranked
@@ -113,33 +116,34 @@
                 <li><span class="undocumented">Warhead Junction removed.</span></li>
             </ul>
         </li>
-                                </ul>
-                                <details class="undocumented" style="margin-top: 16px;">
-                                    <summary>
-                                        <b>
-                                            Ranked Map Rotation
-                                        </b>
-                                    </summary>
-                                    <div class="map-rotations">
-                                        <div class="map-rotation">
-                                            <ul>
-                                                <li>Alterac Pass</li>
-                                                <li>Battlefield of Eternity</li>
-                                                <li>Braxis Holdout</li>
-                                                <li>Cursed Hollow</li>
-                                                <li>Dragon Shire</li>
-                                                <li>Garden of Terror</li>
-                                                <li><span class="removed">Hanamura Temple</span></li>
-                                                <li>Infernal Shrines</li>
-                                                <li>Sky Temple</li>
-                                                <li>Tomb of the Spider Queen</li>
-                                                <li>Towers of Doom</li>
-                                                <li><span class="added">Volskaya Foundry</span></li>
-                                                <li><span class="removed">Warhead Junction</span></li>
-                                            </ul>
+                                    </ul>
+                                    <details class="undocumented" style="margin-top: 16px;">
+                                        <summary>
+                                            <b>
+                                                Ranked Map Rotation
+                                            </b>
+                                        </summary>
+                                        <div class="map-rotations">
+                                            <div class="map-rotation">
+                                                <ul>
+                                                    <li>Alterac Pass</li>
+                                                    <li>Battlefield of Eternity</li>
+                                                    <li>Braxis Holdout</li>
+                                                    <li>Cursed Hollow</li>
+                                                    <li>Dragon Shire</li>
+                                                    <li>Garden of Terror</li>
+                                                    <li><span class="removed">Hanamura Temple</span></li>
+                                                    <li>Infernal Shrines</li>
+                                                    <li>Sky Temple</li>
+                                                    <li>Tomb of the Spider Queen</li>
+                                                    <li>Towers of Doom</li>
+                                                    <li><span class="added">Volskaya Foundry</span></li>
+                                                    <li><span class="removed">Warhead Junction</span></li>
+                                                </ul>
+                                            </div>
                                         </div>
-                                    </div>
-                                </details>
+                                    </details>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -177,7 +181,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

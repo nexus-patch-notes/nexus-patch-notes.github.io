@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2020-03-11 Live · Nexus Patch Notes
         </title>
@@ -87,14 +87,18 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li>
             Fixed a mouse confinement issue when selecting higher resolutions on Mac.
         </li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -112,16 +116,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Chastise [E]
             </strong>
@@ -131,14 +138,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -155,7 +162,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -182,7 +189,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -200,7 +207,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -217,14 +224,15 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        While decently popular, from a win rate perspective Anduin has been underperforming compared to other Healers,
+                                            While decently popular, from a win rate perspective Anduin has been underperforming compared to other Healers,
         so we're giving him some buffs largely to underperforming talents to help him out.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -240,29 +248,32 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Health increased from 2782 to 2860.
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 5.80 to 5.96.
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -279,7 +290,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -296,7 +307,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -346,15 +357,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Arthas is slightly underperforming compared to other Warriors, so we're giving him a small baseline Health buff
+                                            Arthas is slightly underperforming compared to other Warriors, so we're giving him a small baseline Health buff
         which we feel is appropriate since he doesn't have the mobility that a lot of other Warriors bring to the table.
         We've also taken a look at his Level 20 talents and beefed them up all be much more epic.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -369,16 +381,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Devastating Charge [Q]
             </strong>
@@ -388,14 +403,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -412,16 +427,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Since we changed Devastating Charge Diablo has fallen off a bit. While we believe he's in a more healthy spot
+                                            Since we changed Devastating Charge Diablo has fallen off a bit. While we believe he's in a more healthy spot
         overall, we understand how players miss the unique role he had as a tank who had the ability to burst down
         enemies who are out of position. We're giving a little bit of that back in the form of a baseline buff to Shadow
         charge so that he can have some of that fantasy back no matter how players choose to build him.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -436,14 +452,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Emergency Protocol's passive movement speed could be always active.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -458,16 +478,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -484,7 +507,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -512,7 +535,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -529,7 +552,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -546,7 +569,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -573,14 +596,15 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We're giving Imperius a slew of buffs to underperforming talents, which we believe will push him into being a
+                                            We're giving Imperius a slew of buffs to underperforming talents, which we believe will push him into being a
         more stable pick on most maps.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -595,16 +619,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -632,16 +659,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We've heard feedback from Kerrigan players for some time that they would like to have the ability to cancel
+                                            We've heard feedback from Kerrigan players for some time that they would like to have the ability to cancel
         Chrysalis early. We originally intended it to be this way to separate it a bit from other similar mechanics and
         to give opponents a reliable way to counter it, but found that it ended up being less fun and interesting
         overall. Because of this, we're adding the ability for Kerrigan to cancel the effect early.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -656,16 +684,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -682,14 +713,15 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We felt that Peaceful Repose could add something to Kharazim players who are good at proccing Divine Palm, so
+                                            We felt that Peaceful Repose could add something to Kharazim players who are good at proccing Divine Palm, so
         we're greatly increasing its Healing when he does get a successful proc.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -704,16 +736,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -731,7 +766,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -749,14 +784,15 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Malicious Intent and Trickery are getting their additional procs slightly less often than we would like, so
+                                            Malicious Intent and Trickery are getting their additional procs slightly less often than we would like, so
         we're reducing the requirement.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -771,16 +807,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -797,17 +836,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Our thinking with our Raynor changes in our previous patch was to solve a design problem with Ace in the Hole's
+                                            Our thinking with our Raynor changes in our previous patch was to solve a design problem with Ace in the Hole's
         mandatory synergy with Unstable Compound, while simultaneously giving him a bit of a buff overall by making his
         other two talents measure up to its new power. While this was largely successful, we underestimated how much
         more powerful Ace in the Hole would become compared to the new, buffed alternatives. We're lowering its damage a
         bit to compensate for the Slow that it gained, which should make the tier more even overall.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -822,16 +862,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -848,7 +891,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -865,7 +908,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -882,15 +925,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We're giving Gladiator's War Shout a fairly substantial buff to make it more powerful and interesting, and as a
+                                            We're giving Gladiator's War Shout a fairly substantial buff to make it more powerful and interesting, and as a
         result also buffing Bloodlust. We're hoping this opens up an alternative playstyle for Rehgar that can compete
         better with Ancestral Healing.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -905,25 +949,28 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Basic Attack damage increased from 125 to 134.
         </li>
-                                        <li>
+                                            <li>
             Misha Health reduced from 1620 to 1520.
         </li>
-                                        <li>
+                                            <li>
             Misha Health Regeneration reduced from 3.38 to 3.17.
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Mend Pet [E]
             </strong>
@@ -933,12 +980,12 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Rexxar's ability to win the laning phase on point control maps is a little too powerful, so we're nerfing his
+                                            Rexxar's ability to win the laning phase on point control maps is a little too powerful, so we're nerfing his
         ability to keep Misha alive. To compensate him for this nerf, we're increasing his Basic Attack damage, which
         will both help him in latter parts of the game and make the early game more about how well he can work with
         Misha to outtrade the enemy Hero. We're hoping that this leads to more interaction in the laning phase, with
@@ -946,7 +993,8 @@
         unable to push her off. We know there is a fine line between keeping his unique role on these maps and feeling
         too oppressed when playing against him, so we'll be keeping an eye on these changes and will tune as necessary
         going forward.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -961,16 +1009,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -987,14 +1038,15 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Dance of Death was a little too hard to proc, so we're lowering its requirement so that players can get resets
+                                            Dance of Death was a little too hard to proc, so we're lowering its requirement so that players can get resets
         more often from the Heroic upgrade.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1009,22 +1061,25 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Health increased from 1765 to 1850.
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 3.68 to 3.85.
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Weighted Pustule [W]
             </strong>
@@ -1034,15 +1089,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Stukov is underperforming a bit compared to other Healers, and his talents are in a fairly good place right now.
+                                            Stukov is underperforming a bit compared to other Healers, and his talents are in a fairly good place right now.
         To help him out, we're beefing up some of his base stats, which should allow him to better trade with enemy
         Heroes and apply more pressure to the enemy team.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1057,16 +1113,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Ruthless Onslaught [E]
             </strong>
@@ -1076,16 +1135,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        We're making this change to reduce the amount of time that The Butcher has to commit to a charge before he can
+                                            We're making this change to reduce the amount of time that The Butcher has to commit to a charge before he can
         cancel it. Currently there is an awkward time where he charges and may want to cancel it as soon as possible,
         but he is forced to move a fair amount forward before he can cancel his charge. To make this feel more
         responsive, we're reducing this window of time.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1100,16 +1160,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1126,24 +1189,29 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Now the Defense of the Angels no longer has a cooldown reduction component, we're reducing its cooldown to be
+                                            Now the Defense of the Angels no longer has a cooldown reduction component, we're reducing its cooldown to be
         more in line with similar effects.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Defense of the Angels could last longer than intended time.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1158,16 +1226,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Brawl
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 ARAM
             </strong>
@@ -1175,7 +1246,8 @@
                 <li>Varian is now able to be selected in ARAM games.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1190,25 +1262,28 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Health increased from 2000 to 2200.
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 4.17 to 4.58.
         </li>
-                                        <li>
+                                            <li>
             Basic Attack damage reduced from 110 to 100.
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Spectral Scythe [Q]
             </strong>
@@ -1221,7 +1296,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Bone Prison [E]
             </strong>
@@ -1231,7 +1306,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Raise Skeleton [Trait]
             </strong>
@@ -1253,14 +1328,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1277,7 +1352,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1310,7 +1385,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1328,7 +1403,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1345,7 +1420,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1378,7 +1453,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1420,7 +1495,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1465,18 +1540,19 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        Xul's rework has arrived! Our goal with these changes is primarily to make him feel more like a Diablo
+                                            Xul's rework has arrived! Our goal with these changes is primarily to make him feel more like a Diablo
         Necromancer, and to make his Skeletons a larger part of his kit outside of their pushing potential. Xul now has
         the ability to spawn Skeletal Warriors in combat via Spectral Scythe, and they now explode for damage when they
         die, giving enemy Heroes a reason to stay away from them while they mow them down. We also updated Xul's talents
         to embrace this fantasy, with many options to use Skeletons as a mechanism to deliver various buffs to Xul and
         debuffs to the enemy team. We had a blast testing him, and hope you enjoy him as much as we have!
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1515,7 +1591,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

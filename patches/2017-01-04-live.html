@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2017-01-04 Live · Nexus Patch Notes
         </title>
@@ -110,14 +110,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Telekinesis will now correctly interrupt E.T.C.'s Mosh Pit.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -133,11 +137,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             <p>
             </p>
             <p>
@@ -161,7 +168,8 @@
             <p>
             </p>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -176,32 +184,36 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Stats
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Now has 15 Physical Armor
         </li>
-                                        <li>
+                                            <li>
             <span class="ptr-to-live">
                 Health decreased from 2582 to 2404
             </span>
         </li>
-                                        <li>
+                                            <li>
             <span class="ptr-to-live">
                 Health Regeneration decreased from 5.36 to 5.01
             </span>
         </li>
-                                    </ul>
-                                    <p>
-                                        <!-- Bug Fixes -->
-                                    </p>
+                                        </ul>
+                                        <p>
+                                            <!-- Bug Fixes -->
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -216,18 +228,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Abilities
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     All Shall Burn (E)
@@ -245,7 +260,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Demonic Invasion (R)
@@ -260,14 +275,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: rgb(0, 153, 255);">
                 <strong>
                     Level 4
@@ -315,7 +330,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: rgb(0, 153, 255);">
                 Level 7
             </strong>
@@ -338,7 +353,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: rgb(0, 153, 255);">
                 Level 16
             </strong>
@@ -361,17 +376,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        For a while now, Azmodan's All Shall Burn hasn't been an attractive ability to build around. We're making part
+                                            For a while now, Azmodan's All Shall Burn hasn't been an attractive ability to build around. We're making part
         of March of Sin baseline to make it feel a little more useful in the early game, and reducing the initial cast
         range but increasing the tether range require to cancel it so that it will more consistently get some value
         (instead of cancelling immediately if cast at maximum range). A few of his less powerful Talents are also being
         improved to better fit the gluttonous Lord of Sin's tastes.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -386,14 +402,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Chromie's Hourglass will no longer appear to flicker after casting Hearthstone while moving.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -408,14 +428,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Rock-It! Turret range indicators will now correctly display while they are active.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -430,21 +454,25 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: rgb(153, 0, 255);">
             <strong>
                 Stats
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Now has 10 Armor while in Worgen form
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -459,15 +487,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Becoming trapped by Chromie's Time Trap while using Radiant Dash with the Way of the Hundred Fists Talent
             will no longer prevent Kharazim from issuing Basic Attacks until Radiant Dash is cast a second time.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -482,18 +514,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: rgb(153, 0, 255);">
             <strong>
                 Talents
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: rgb(0, 153, 255);">
                 <strong>
                     Level 7
@@ -506,7 +541,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -521,18 +557,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: rgb(153, 0, 255);">
             <strong>
                 Talents
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: rgb(0, 153, 255);">
                 <strong>
                     Level 1
@@ -571,17 +610,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        The functionality of Covert Ops was overly complex for such a simple concept: Buff your Pinning Shot if you've
+                                            The functionality of Covert Ops was overly complex for such a simple concept: Buff your Pinning Shot if you've
         been cloaked for a while. The talent was performing well, so this isn't an attempt to make it worse or better,
         but rather make it more clear when you have the bonus and when you don't. Tactical Espionage, however, was
         underperforming quite a bit, so we decided to roll some of its components into Advanced Cloaking, since the
         fantasy and flavor of both talents were so aligned anyways.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -596,18 +636,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: rgb(153, 0, 255);">
             <strong>
                 Talents
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: rgb(0, 153, 255);">
                 <strong>
                     Level 4
@@ -625,17 +668,22 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue causing Hyperion to gain benefits from several of Raynor's Basic Attack Talents.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -650,25 +698,29 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             A bowl no longer appears at Samuro's feet during his dance animation.
         </li>
-                                        <li>
+                                            <li>
             The cooldown for Critical Strike will no longer stop counting down when he is killed.
         </li>
-                                        <li>
+                                            <li>
             Casting Mirror Image after learning Way of Illusion will no longer cause a Talent Quest progress sound to
             play.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that could cause certain Hero Abilities and Summons to continue tracking the primary Samuro
             after casting Mirror Image.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -683,16 +735,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Abilities
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Mind Control (R)
@@ -707,14 +762,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Level 1
@@ -746,7 +801,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Level 7
@@ -763,7 +818,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Level 13
@@ -780,16 +835,17 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        With the reintroduction of Haunted Mines, we wanted to take a look at Sylvanas and her ability to disable
+                                            With the reintroduction of Haunted Mines, we wanted to take a look at Sylvanas and her ability to disable
         structures. While we feel this is a very important aspect of who Sylvanas is, the Paralysis talent at level 1
         pushed this gameplay a little too far. Beyond that, we introduced a new level 1 talent to fill this spot and
         made some tuning changes to some of her under-performing talents.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -804,14 +860,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The Earthquake tooltip has been updated to reflect that it pulses once every 4 seconds.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -826,17 +886,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             The range indicator for Overkill will now correctly display while the Ability is active.
         </li>
-                                        <li>
+                                            <li>
             The range indicator for Drakken Laser Drill will now correctly display while the Ability is active.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -851,21 +915,25 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that could prevent Shields granted by the Shroud of Adun Talent from fully recharging.
         </li>
-                                        <li>
+                                            <li>
             Shroud of Adun will no longer accumulate Shields while using Hearthstone.
         </li>
-                                        <li>
+                                            <li>
             Seeker in the Dark's duration is now correctly paused while a target affected by Singularity Spike is caught
             within Void Prison.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -880,23 +948,26 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Zul'jin, Warlord of the Amani,
+                                    <div class="releases-section">
+                                        <p>
+                                            Zul'jin, Warlord of the Amani,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <p>
-                                        <span style="color: #9933ff;">
+                                        </p>
+                                        <p>
+                                            <span style="color: #9933ff;">
             <strong>
                 Trait
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Berserker (D)
@@ -911,16 +982,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9933ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9933ff;">
             <strong>
                 Basic Abilities
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Grievous Throw (Q)
@@ -933,7 +1004,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Twin Cleave (W)
@@ -946,7 +1017,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Regeneration (E)
@@ -959,16 +1030,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9933ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9933ff;">
             <strong>
                 Heroic Abilities
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Taz'dingo (R)
@@ -981,7 +1052,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Guillotine (R)
@@ -994,7 +1065,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1033,7 +1105,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

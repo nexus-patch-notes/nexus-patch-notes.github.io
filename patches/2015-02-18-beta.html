@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2015-02-18 Beta · Nexus Patch Notes
         </title>
@@ -105,13 +105,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Brightwing's Soothing Mist Trait will no longer stop functioning after coming under the effects of
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Brightwing's Soothing Mist Trait will no longer stop functioning after coming under the effects of
             Zeratul's Void Prison.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -127,15 +131,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Spirits created by Chen's Storm, Earth, Fire Heroic Ability will no longer fly across the Battleground
             after using their Triple Attack or Split Up Abilities to cross an enemy Zeratul's Void Prison.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -150,13 +158,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Raynor's Adrenaline Rush Ability will no longer cleanse movement impairing effects prior to learning the
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Raynor's Adrenaline Rush Ability will no longer cleanse movement impairing effects prior to learning the
             Fight or Flight Talent.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -171,13 +183,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Respawn waypoints set from The Lost Vikings' tombstones onto an enemy Hero will no longer track that
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Respawn waypoints set from The Lost Vikings' tombstones onto an enemy Hero will no longer track that
             Hero through the Fog of War.</li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -192,23 +208,27 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Brightwing's Soothing Mist Trait will no longer stop functioning after coming under the effects of
             Zeratul's Void Prison.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue which could allow Zeratul's Singularity Spike to deal more damage than intended when cast
             multiple times using the Double Bombs Talents.
         </li>
-                                        <li>
+                                            <li>
             Spirits created by Chen's Storm, Earth, Fire Heroic Ability will no longer fly across the Battleground
             after using their Triple Attack or Split Up Abilities to cross an enemy Zeratul's Void Prison.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -247,7 +267,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

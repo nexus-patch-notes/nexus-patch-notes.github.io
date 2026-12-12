@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2026-04-09 PTR · Nexus Patch Notes
         </title>
@@ -92,460 +92,464 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li><span class="undocumented">Fixed an issue causing increased Movement Speed visual effects
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li><span class="undocumented">Fixed an issue causing increased Movement Speed visual effects
                 to be created when joining a Toy Train.</span></li>
-                                    <li><span class="undocumented">Fixed an issue causing respawn timers from Level 10 to 23
+                                        <li><span class="undocumented">Fixed an issue causing respawn timers from Level 10 to 23
                 to be lower than intended.</span></li>
-                                </ul>
-                                <details class="undocumented" style="margin-top: 16px;">
-                                    <summary>
-                                        <b>
-                                            Respawn Timers Table
-                                        </b>
-                                    </summary>
-                                    <table class="table-condensed undocumented">
-                                        <tbody>
-                                            <tr>
-                                                <th>
-                                                    Level
-                                                </th>
-                                                <th>
-                                                    Old
-                                                </th>
-                                                <th>
-                                                    New
-                                                </th>
-                                                <th>
-                                                    Difference
-                                                </th>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    1
-                                                </td>
-                                                <td>
-                                                    15
-                                                </td>
-                                                <td>
-                                                    15
-                                                </td>
-                                                <td class="unchanged">
-                                                    0
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    2
-                                                </td>
-                                                <td>
-                                                    16
-                                                </td>
-                                                <td>
-                                                    16
-                                                </td>
-                                                <td class="unchanged">
-                                                    0
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    3
-                                                </td>
-                                                <td>
-                                                    17
-                                                </td>
-                                                <td>
-                                                    17
-                                                </td>
-                                                <td class="unchanged">
-                                                    0
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    4
-                                                </td>
-                                                <td>
-                                                    18
-                                                </td>
-                                                <td>
-                                                    18
-                                                </td>
-                                                <td class="unchanged">
-                                                    0
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    5
-                                                </td>
-                                                <td>
-                                                    19
-                                                </td>
-                                                <td>
-                                                    19
-                                                </td>
-                                                <td class="unchanged">
-                                                    0
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    6
-                                                </td>
-                                                <td>
-                                                    20
-                                                </td>
-                                                <td>
-                                                    21
-                                                </td>
-                                                <td class="increased">
-                                                    +1
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    7
-                                                </td>
-                                                <td>
-                                                    21
-                                                </td>
-                                                <td>
-                                                    22
-                                                </td>
-                                                <td class="increased">
-                                                    +1
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    8
-                                                </td>
-                                                <td>
-                                                    22
-                                                </td>
-                                                <td>
-                                                    24
-                                                </td>
-                                                <td class="increased">
-                                                    +2
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    9
-                                                </td>
-                                                <td>
-                                                    23
-                                                </td>
-                                                <td>
-                                                    25
-                                                </td>
-                                                <td class="increased">
-                                                    +2
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    10
-                                                </td>
-                                                <td>
-                                                    24
-                                                </td>
-                                                <td>
-                                                    27
-                                                </td>
-                                                <td class="increased">
-                                                    +3
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    11
-                                                </td>
-                                                <td>
-                                                    26
-                                                </td>
-                                                <td>
-                                                    29
-                                                </td>
-                                                <td class="increased">
-                                                    +3
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    12
-                                                </td>
-                                                <td>
-                                                    29
-                                                </td>
-                                                <td>
-                                                    31
-                                                </td>
-                                                <td class="increased">
-                                                    +2
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    13
-                                                </td>
-                                                <td>
-                                                    32
-                                                </td>
-                                                <td>
-                                                    33
-                                                </td>
-                                                <td class="increased">
-                                                    +1
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    14
-                                                </td>
-                                                <td>
-                                                    36
-                                                </td>
-                                                <td>
-                                                    35
-                                                </td>
-                                                <td class="decreased">
-                                                    -1
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    15
-                                                </td>
-                                                <td>
-                                                    40
-                                                </td>
-                                                <td>
-                                                    37
-                                                </td>
-                                                <td class="decreased">
-                                                    -3
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    16
-                                                </td>
-                                                <td>
-                                                    44
-                                                </td>
-                                                <td>
-                                                    40
-                                                </td>
-                                                <td class="decreased">
-                                                    -4
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    17
-                                                </td>
-                                                <td>
-                                                    50
-                                                </td>
-                                                <td>
-                                                    43
-                                                </td>
-                                                <td class="decreased">
-                                                    -7
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    18
-                                                </td>
-                                                <td>
-                                                    56
-                                                </td>
-                                                <td>
-                                                    46
-                                                </td>
-                                                <td class="decreased">
-                                                    -10
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    19
-                                                </td>
-                                                <td>
-                                                    62
-                                                </td>
-                                                <td>
-                                                    51
-                                                </td>
-                                                <td class="decreased">
-                                                    -11
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    20
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    54
-                                                </td>
-                                                <td class="decreased">
-                                                    -11
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    21
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    57
-                                                </td>
-                                                <td class="decreased">
-                                                    -8
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    22
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    63
-                                                </td>
-                                                <td class="decreased">
-                                                    -2
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    23
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    24
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    25
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    26
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    27
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    28
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    29
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                            <tr>
-                                                <td>
-                                                    30
-                                                </td>
-                                                <td>
-                                                    65
-                                                </td>
-                                                <td>
-                                                    70
-                                                </td>
-                                                <td class="increased">
-                                                    +5
-                                                </td>
-                                            </tr>
-                                        </tbody>
-                                    </table>
-                                </details>
+                                    </ul>
+                                    <details class="undocumented" style="margin-top: 16px;">
+                                        <summary>
+                                            <b>
+                                                Respawn Timers Table
+                                            </b>
+                                        </summary>
+                                        <table class="table-condensed undocumented">
+                                            <tbody>
+                                                <tr>
+                                                    <th>
+                                                        Level
+                                                    </th>
+                                                    <th>
+                                                        Old
+                                                    </th>
+                                                    <th>
+                                                        New
+                                                    </th>
+                                                    <th>
+                                                        Difference
+                                                    </th>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        1
+                                                    </td>
+                                                    <td>
+                                                        15
+                                                    </td>
+                                                    <td>
+                                                        15
+                                                    </td>
+                                                    <td class="unchanged">
+                                                        0
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        2
+                                                    </td>
+                                                    <td>
+                                                        16
+                                                    </td>
+                                                    <td>
+                                                        16
+                                                    </td>
+                                                    <td class="unchanged">
+                                                        0
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        3
+                                                    </td>
+                                                    <td>
+                                                        17
+                                                    </td>
+                                                    <td>
+                                                        17
+                                                    </td>
+                                                    <td class="unchanged">
+                                                        0
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        4
+                                                    </td>
+                                                    <td>
+                                                        18
+                                                    </td>
+                                                    <td>
+                                                        18
+                                                    </td>
+                                                    <td class="unchanged">
+                                                        0
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        5
+                                                    </td>
+                                                    <td>
+                                                        19
+                                                    </td>
+                                                    <td>
+                                                        19
+                                                    </td>
+                                                    <td class="unchanged">
+                                                        0
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        6
+                                                    </td>
+                                                    <td>
+                                                        20
+                                                    </td>
+                                                    <td>
+                                                        21
+                                                    </td>
+                                                    <td class="increased">
+                                                        +1
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        7
+                                                    </td>
+                                                    <td>
+                                                        21
+                                                    </td>
+                                                    <td>
+                                                        22
+                                                    </td>
+                                                    <td class="increased">
+                                                        +1
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        8
+                                                    </td>
+                                                    <td>
+                                                        22
+                                                    </td>
+                                                    <td>
+                                                        24
+                                                    </td>
+                                                    <td class="increased">
+                                                        +2
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        9
+                                                    </td>
+                                                    <td>
+                                                        23
+                                                    </td>
+                                                    <td>
+                                                        25
+                                                    </td>
+                                                    <td class="increased">
+                                                        +2
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        10
+                                                    </td>
+                                                    <td>
+                                                        24
+                                                    </td>
+                                                    <td>
+                                                        27
+                                                    </td>
+                                                    <td class="increased">
+                                                        +3
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        11
+                                                    </td>
+                                                    <td>
+                                                        26
+                                                    </td>
+                                                    <td>
+                                                        29
+                                                    </td>
+                                                    <td class="increased">
+                                                        +3
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        12
+                                                    </td>
+                                                    <td>
+                                                        29
+                                                    </td>
+                                                    <td>
+                                                        31
+                                                    </td>
+                                                    <td class="increased">
+                                                        +2
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        13
+                                                    </td>
+                                                    <td>
+                                                        32
+                                                    </td>
+                                                    <td>
+                                                        33
+                                                    </td>
+                                                    <td class="increased">
+                                                        +1
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        14
+                                                    </td>
+                                                    <td>
+                                                        36
+                                                    </td>
+                                                    <td>
+                                                        35
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -1
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        15
+                                                    </td>
+                                                    <td>
+                                                        40
+                                                    </td>
+                                                    <td>
+                                                        37
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -3
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        16
+                                                    </td>
+                                                    <td>
+                                                        44
+                                                    </td>
+                                                    <td>
+                                                        40
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -4
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        17
+                                                    </td>
+                                                    <td>
+                                                        50
+                                                    </td>
+                                                    <td>
+                                                        43
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -7
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        18
+                                                    </td>
+                                                    <td>
+                                                        56
+                                                    </td>
+                                                    <td>
+                                                        46
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -10
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        19
+                                                    </td>
+                                                    <td>
+                                                        62
+                                                    </td>
+                                                    <td>
+                                                        51
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -11
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        20
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        54
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -11
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        21
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        57
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -8
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        22
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        63
+                                                    </td>
+                                                    <td class="decreased">
+                                                        -2
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        23
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        24
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        25
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        26
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        27
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        28
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        29
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        30
+                                                    </td>
+                                                    <td>
+                                                        65
+                                                    </td>
+                                                    <td>
+                                                        70
+                                                    </td>
+                                                    <td class="increased">
+                                                        +5
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </details>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -563,18 +567,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bombardment
@@ -584,7 +591,8 @@
                 <li><span class="undocumented">Damage increased from 2875 to 3000.</span></li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -600,13 +608,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Heroes to collect more Skulls than allowed during
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Heroes to collect more Skulls than allowed during
                 the Objective phase on Haunted Mines.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -624,16 +636,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Frostmourne Hungers [D]
             </strong>
@@ -643,24 +658,29 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Frost Presence to fire the Quest Completed
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Frost Presence to fire the Quest Completed
                 notification twice.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing Frost Presence to give double Quest progress when
+                                            <li><span class="undocumented">Fixed an issue causing Frost Presence to give double Quest progress when
                 hitting an enemy Hero with both the path and the circle.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing Rime to heal Arthas even when not Stunned,
+                                            <li><span class="undocumented">Fixed an issue causing Rime to heal Arthas even when not Stunned,
                 Rooted, or Slowed.</span></li>
-                                        <li><span class="undocumented">Fixed an issue causing Ghouls summoned by Army of the Dead to have a
+                                            <li><span class="undocumented">Fixed an issue causing Ghouls summoned by Army of the Dead to have a
                 duration instead of losing Health over time. </span></li>
-                                        <li><span class="undocumented">The tooltip for Frost Presence has been updated from "Root enemy Heroes"
+                                            <li><span class="undocumented">The tooltip for Frost Presence has been updated from "Root enemy Heroes"
                 to "Hit enemy Heroes". </span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -675,15 +695,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Wrecking Ball to show the mark on targets barely
                 not in range.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -698,16 +722,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Rock-It! Turret [Q]
             </strong>
@@ -717,7 +744,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Robo-Goblin [R1]
             </strong>
@@ -728,7 +755,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -743,16 +771,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Necrotic Embrace [W]
             </strong>
@@ -766,18 +797,23 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing effects related to the duration of
                 Necrotic Embrace to not work correctly.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -792,16 +828,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -830,18 +869,23 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue that caused Guardian of Tirisfal to not increase
                 Arcane Rift's search duration.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -856,16 +900,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -882,7 +929,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -899,7 +946,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -914,15 +962,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <span class="undocumented">Fixed an issue causing Living Meteor
                 to not deal the landing damage.</span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -937,16 +989,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -963,7 +1018,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -983,7 +1038,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1013,7 +1068,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1028,16 +1084,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1065,7 +1124,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1081,7 +1140,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1096,16 +1156,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Lunar Flare [E]
             </strong>
@@ -1115,14 +1178,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1140,7 +1203,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1157,7 +1220,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1196,7 +1260,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

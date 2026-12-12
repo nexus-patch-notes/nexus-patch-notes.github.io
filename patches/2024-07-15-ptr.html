@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2024-07-15 PTR · Nexus Patch Notes
         </title>
@@ -95,46 +95,54 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Updates
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                 </h3>
-                                <p>
-                                    <strong style="color: #9900ff">
+                                <div class="updates-section">
+                                    <p>
+                                        <strong style="color: #9900ff">
             Try Mode
         </strong>
-                                </p>
-                                <ul>
-                                    <li>Regeneration Globe Generator added <span class="undocumented">near the Healing Fountain</span>.</li>
-                                </ul>
+                                    </p>
+                                    <ul>
+                                        <li>Regeneration Globe Generator added <span class="undocumented">near the Healing Fountain</span>.</li>
+                                    </ul>
+                                </div>
                             </div>
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>Catapults will now display properly in the Death Recap.</li>
-                                    <li>Effects that reduce your vision radius now prevent
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li>Catapults will now display properly in the Death Recap.</li>
+                                        <li>Effects that reduce your vision radius now prevent
             soft reveals (things that make your character visible).</li>
-                                    <li>Fixed an issue that caused Dance animations to persist
+                                        <li>Fixed an issue that caused Dance animations to persist
             after moving, using an Ability, or attacking.</li>
-                                    <li>Fixed an issue that caused Structures to not activate
+                                        <li>Fixed an issue that caused Structures to not activate
             their Call for Help mechanics when multiple enemy
             Heroes attack an enemy Hero at the same time.</li>
-                                    <li>Fixed an issue that caused Heroes to not spawn at the start of the game.</li>
-                                    <li>Fixed an issue that caused Heroes with non-standard Deaths to display their final hit
+                                        <li>Fixed an issue that caused Heroes to not spawn at the start of the game.</li>
+                                        <li>Fixed an issue that caused Heroes with non-standard Deaths to display their final hit
             incorrectly in the Death Recap.</li>
-                                    <li>Fixed an issue that caused overhead shrub indicator to persist after leaving the shrub.</li>
-                                    <li>Fixed an issue that caused targets inside shrubs to be revealed by proximity
+                                        <li>Fixed an issue that caused overhead shrub indicator to persist after leaving the shrub.</li>
+                                        <li>Fixed an issue that caused targets inside shrubs to be revealed by proximity
             when the other unit has vision reduction.</li>
-                                    <li>Fixed an issue that caused some Abilities to allow the caster to gather Experience Globes
+                                        <li>Fixed an issue that caused some Abilities to allow the caster to gather Experience Globes
             while inside a shrub.</li>
-                                    <li>Fixed an issue that caused some passive Movement Speed benefits to not behave consistently.</li>
-                                    <li>Fixed an issue that caused Summons to not have their Attack Speed reduced when attacking Heroes
+                                        <li>Fixed an issue that caused some passive Movement Speed benefits to not behave consistently.</li>
+                                        <li>Fixed an issue that caused Summons to not have their Attack Speed reduced when attacking Heroes
             who can reduce the Attack Speed of attackers upon taking damage (e.g. Imposing Presence).</li>
-                                    <li>Fixed an issue that caused shield-like effects to not be treated as Shields.</li>
-                                    <li>Fixed an issue that caused vignette borders on some cutscenes to render incorrectly
+                                        <li>Fixed an issue that caused shield-like effects to not be treated as Shields.</li>
+                                        <li>Fixed an issue that caused vignette borders on some cutscenes to render incorrectly
             at higher than 1080x1920 resolutions.</li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -152,12 +160,16 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>Fixed an issue that caused the Toy Train to not be dismounted by Garden of Terror's Polymorph.</li>
-                                    </ul>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>Fixed an issue that caused the Toy Train to not be dismounted by Garden of Terror's Polymorph.</li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -176,11 +188,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -197,7 +212,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -217,7 +232,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -234,7 +249,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -250,11 +266,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -274,7 +293,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -291,7 +310,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -318,7 +337,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -333,11 +353,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -354,7 +377,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -369,14 +393,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Ana's abilities caused players to highlight enemies.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -391,11 +419,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -412,7 +443,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -429,7 +460,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -446,7 +477,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -461,11 +493,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -482,7 +517,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -497,11 +533,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -518,7 +557,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -533,14 +573,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that caused All Shall Burn talents to not apply their on-kill effects unless Azmodan has taken Master of Destruction.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -557,7 +600,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -572,11 +616,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -593,7 +640,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -608,16 +656,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -637,14 +688,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -661,7 +716,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -678,7 +733,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -693,14 +749,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue with Blinds not preventing all Physical damage.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -715,11 +775,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -736,7 +799,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -751,14 +815,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Cho'Gall's abilities caused players to highlight enemies.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -775,7 +842,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -790,26 +858,29 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that caused Abathur's Ultimate Evolution Spell Power to not be granted to Ultimate Evolution Sand Echo Sand Blasts.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused Defense Matrix to not reduce the damage of Sand Echo Sand Blasts.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused Sand Blast Echoes to reveal Chromie.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused Sand Echo Sand Blast damage to not gain the benefits of Spell Leech.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused Sand Echo Sand Blasts to still be fired if Chromie's Sand Blast is interrupted.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -826,7 +897,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -843,7 +914,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -858,11 +930,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -889,7 +964,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -904,11 +980,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -925,7 +1004,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -942,7 +1021,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -957,11 +1037,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -978,7 +1061,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -993,11 +1077,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1014,7 +1101,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1031,7 +1118,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1048,7 +1135,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1063,11 +1151,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1084,7 +1175,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1099,14 +1191,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Cho'Gall's abilities caused players to highlight enemies.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1123,7 +1218,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1138,19 +1234,23 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             General
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Added indicator arrows to Gazlowe's Xplodium Bomb warning indicator.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1165,16 +1265,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1201,7 +1304,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1218,7 +1321,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1238,7 +1341,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1255,17 +1358,21 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that caused Dodge to not prevent all on-hit effects.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1282,7 +1389,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1299,7 +1406,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1316,7 +1423,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1331,11 +1439,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1352,7 +1463,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1367,11 +1479,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1388,7 +1503,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1405,7 +1520,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1422,7 +1537,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1437,11 +1553,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1458,7 +1577,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1475,7 +1594,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1490,11 +1610,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1511,7 +1634,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1526,20 +1650,23 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that caused Defense Matrix to not reduce the damage of the Shade's Death and Decay.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused the Shade's damage to not gain the benefits of Spell Leech.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused the Shade's Death and Decay to still be fired if Kel'Thuzad's Death and Decay cast is interrupted.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1556,7 +1683,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1571,11 +1699,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1592,7 +1723,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1607,11 +1739,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1628,7 +1763,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1643,11 +1779,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1674,7 +1813,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1689,11 +1829,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1710,7 +1853,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1725,11 +1869,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1746,7 +1893,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1763,7 +1910,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1780,7 +1927,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1795,11 +1943,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1816,7 +1967,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1831,11 +1983,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1852,7 +2007,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1869,7 +2024,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1884,11 +2040,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1905,7 +2064,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1928,7 +2087,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1943,11 +2103,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1964,7 +2127,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1979,11 +2143,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2000,7 +2167,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2015,11 +2183,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2036,7 +2207,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2053,7 +2224,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2068,14 +2240,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Mei's abilities caused players to highlight enemies.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2092,7 +2267,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2119,7 +2294,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2134,11 +2310,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2165,7 +2344,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2180,11 +2360,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2201,7 +2384,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2218,7 +2401,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2233,11 +2417,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2254,7 +2441,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2269,11 +2457,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2290,7 +2481,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2305,11 +2497,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2326,7 +2521,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2341,16 +2537,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Grappling Hook [Trait]
             </strong>
@@ -2360,7 +2559,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Carnage [Q]
             </strong>
@@ -2370,7 +2569,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Blood Rage [W]
             </strong>
@@ -2383,7 +2582,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Revolving Sweep [E]
             </strong>
@@ -2393,14 +2592,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2417,7 +2616,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2434,7 +2633,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2454,14 +2653,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2478,7 +2681,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -2498,7 +2701,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2515,7 +2718,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2530,11 +2734,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -2551,7 +2758,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2566,16 +2774,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2598,7 +2809,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2613,11 +2825,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2634,7 +2849,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2651,7 +2866,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2668,7 +2883,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2683,11 +2899,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2704,7 +2923,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2721,7 +2940,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2736,11 +2956,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             <p>
                 <strong style="color: rgb(153, 0, 255);">
                     Base
@@ -2817,7 +3040,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <p>
                 <strong style="color: rgb(153, 0, 255);">
                     General
@@ -2831,7 +3054,8 @@
             <p>
             </p>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2846,11 +3070,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2867,7 +3094,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2882,11 +3110,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2903,7 +3134,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2918,11 +3150,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2939,7 +3174,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2954,11 +3190,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -2975,7 +3214,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2992,7 +3231,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3007,11 +3247,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3028,7 +3271,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3043,11 +3287,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Olaf
             </strong>
@@ -3057,7 +3304,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -3074,7 +3321,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3089,14 +3337,17 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that caused the last bullet from Tracer's previous magazine to be fired when Tracer's Reload completes.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -3113,7 +3364,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3130,7 +3381,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3145,11 +3397,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -3166,7 +3421,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -3183,7 +3438,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3200,7 +3455,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3217,7 +3472,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3232,11 +3488,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3253,7 +3512,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3268,11 +3528,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -3292,7 +3555,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3309,7 +3572,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -3326,7 +3589,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3341,11 +3605,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3362,7 +3629,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3377,11 +3645,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3398,7 +3669,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3413,14 +3685,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue where Yrel's abilities caused players to highlight enemies.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3435,11 +3711,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -3456,7 +3735,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3471,16 +3751,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Particle Grenade [Q]
             </strong>
@@ -3490,7 +3773,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Shield Ally [E]
             </strong>
@@ -3500,14 +3783,14 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3524,7 +3807,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3541,14 +3824,18 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3565,7 +3852,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3604,7 +3892,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

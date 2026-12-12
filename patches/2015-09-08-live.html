@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2015-09-08 Live · Nexus Patch Notes
         </title>
@@ -105,14 +105,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Abathur's Toxic Nests will no longer provide larger than intended areas of vision.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -128,19 +132,22 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Rexxar, Champion of the Horde,
+                                    <div class="releases-section">
+                                        <p>
+                                            Rexxar, Champion of the Horde,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Trait</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Misha</strong></span>
+                                        </p>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Trait</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Misha</strong></span>
             <ul>
                 <li>Misha, Rexxar's faithful bear companion, accompanies you on the
                     battlefield at all times. She has her own Health pool, and can be ordered to attack enemies or
@@ -158,46 +165,47 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Spirit Swoop (Q)</strong></span>
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Spirit Swoop (Q)</strong></span>
             <ul>
                 <li>Deal damage to enemies in a line, slowing them by 30% for 2
                     seconds.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Misha, Charge! (W)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Misha, Charge! (W)</strong></span>
             <ul>
                 <li>Misha charges in a line, dealing 30 damage and stunning enemies for 1.25 seconds.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Mend Pet (E)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Mend Pet (E)</strong></span>
             <ul>
                 <li>Heal Misha over 5 seconds.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Unleash the Boars
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Unleash the Boars
                     (R)</strong></span>
             <ul>
                 <li>Release a herd of boars that track down all enemy Heroes in a direction, dealing a small amount of
                     damage, revealing, and slowing enemies by 40% for 5 seconds.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Bestial Wrath (R)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Bestial Wrath (R)</strong></span>
             <ul>
                 <li>Increases Misha's Basic Attack damage by 150% for 12 seconds.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -236,7 +244,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

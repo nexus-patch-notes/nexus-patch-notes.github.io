@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2016-05-04 Live · Nexus Patch Notes
         </title>
@@ -105,15 +105,19 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Bonus damage from the Sun King's Fury Talent will no longer be applied when Kael'thas's Basic Attacks miss
             due to Blind or Evasion effects.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -129,21 +133,24 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="updates-section">
+                                        <ul>
+                                            <li>
             Health decreased from 1270 (+4% per level) to 1206 (+4% per level).
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration decreased from 5.25 (+4% per level) to approximately 5.02 (+4% per level) Health per
             second.
         </li>
-                                        <li>
+                                            <li>
             Basic Attack damage reduced from 29 (+4% per level) to 27 (+4% per level).
         </li>
-                                        <li>
+                                            <li>
             Focus Fire (Talent)
             <ul>
                 <li>
@@ -151,7 +158,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             Locked and Loaded (Talent)
             <ul>
                 <li>
@@ -159,7 +166,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Melee (W)
@@ -176,7 +183,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Recall (E)
@@ -196,26 +203,27 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        As we're sure many of you have noticed, Tracer is performing just a little too well on all fronts. While we are
+                                            As we're sure many of you have noticed, Tracer is performing just a little too well on all fronts. While we are
         excited to bring her to the Nexus, we understand that in the right hands, she can be an absolute terror to the
         enemy team. We're lowering her Health, Basic Attack damage, and increasing Recall's cooldown to make her less
         universally powerful. We're going to be giving back some of that Basic Attack damage on her Level 16 Talent tier
         to further separate Sleight of Hand from the other options, which should help the choice between more Pulse Bomb
         charges vs. stronger Basic Attacks feel like a more meaningful decision.
-                                        <br/>
-                                        <br/>
-                                        We also saw an opportunity to help improve her Talent pick rates, so we're making minor adjustments to Pulse
+                                            <br/>
+                                            <br/>
+                                            We also saw an opportunity to help improve her Talent pick rates, so we're making minor adjustments to Pulse
         Strike and Slipstream.
-                                        <br/>
-                                        <br/>
-                                        We'll continue to keep a close eye on her, as we believe she is similar to Illidan, where the right place from a
+                                            <br/>
+                                            <br/>
+                                            We'll continue to keep a close eye on her, as we believe she is similar to Illidan, where the right place from a
         balance perspective is more narrow than most of our other Heroes.
-                                    </blockquote>
+                                        </blockquote>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -254,7 +262,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

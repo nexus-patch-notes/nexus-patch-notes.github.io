@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2025-09-30 Live · Nexus Patch Notes
         </title>
@@ -98,30 +98,33 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Updates
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                 </h3>
-                                <p>
-                                    <span style="color: #9900ff;">
+                                <div class="updates-section">
+                                    <p>
+                                        <span style="color: #9900ff;">
             <strong>
                 Experience
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li>Small Experience Globes <span class="ptr-to-live"><s>will now vanish if
+                                    </p>
+                                    <ul>
+                                        <li>Small Experience Globes <span class="ptr-to-live"><s>will now vanish if
                     no allied Hero is within 15 radius of them</s>
                 have been removed</span>.</li>
-                                </ul>
-                                <p>
-                                    <span style="color: #9900ff;">
+                                    </ul>
+                                    <p>
+                                        <span style="color: #9900ff;">
             <strong>
                 A Call for Help
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li>Forts, Keeps, and Core will now grant allied Heroes that take damage in their radius
+                                    </p>
+                                    <ul>
+                                        <li>Forts, Keeps, and Core will now grant allied Heroes that take damage in their radius
             <span class="ptr-to-live"><s>50</s> 35</span> Armor for 4 seconds.
             <ul>
                 <li><span class="undocumented">Forts grant this Armor to allied Heroes within 5.4 range from their
@@ -132,35 +135,35 @@
                         center.</span></li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span class="ptr-to-live"><s>While this Armor is in effect, enemy
                     Heroes that attack the target will be Slowed by 20%.</s></span>
         </li>
-                                    <li>Forts, Keeps, and Core will no longer prioritize an enemy Hero
+                                        <li>Forts, Keeps, and Core will no longer prioritize an enemy Hero
             when an allied Hero is attacked.</li>
-                                </ul>
-                                <p>
-                                    <span style="color: #9900ff;">
+                                    </ul>
+                                    <p>
+                                        <span style="color: #9900ff;">
             <strong>
                 Minions
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li>When a Hero attacks an enemy Structure with a Basic Attack,
+                                    </p>
+                                    <ul>
+                                        <li>When a Hero attacks an enemy Structure with a Basic Attack,
             allied Minions nearby become Inspired, gaining 35% Attack Speed
             and 35% Movement Speed for 3 seconds.
         </li>
-                                </ul>
-                                <p>
-                                    <span style="color: #9900ff;">
+                                    </ul>
+                                    <p>
+                                        <span style="color: #9900ff;">
             <strong>
                 Structures
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li>
+                                    </p>
+                                    <ul>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Fort's Gates
@@ -170,7 +173,7 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 5300 to 6000</span>.</li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Keep's Gates
@@ -180,7 +183,7 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 6150 to 7000</span>.</li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Fort's Towers
@@ -190,7 +193,7 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 4300 to 4850</span>.</li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Keep's Towers
@@ -200,7 +203,7 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 5300 to 6000</span>.</li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Forts
@@ -210,7 +213,7 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 15450 to 17380</span>.</li>
             </ul>
         </li>
-                                    <li>
+                                        <li>
             <span style="color: #0099ff;">
                 <strong>
                     Keeps
@@ -220,26 +223,31 @@
                 <li>Health increased by 12.5%<span class="undocumented">, from 20050 to 22550</span>.</li>
             </ul>
         </li>
-                                </ul>
-                                <p>
-                                    <span style="color: #9900ff;">
+                                    </ul>
+                                    <p>
+                                        <span style="color: #9900ff;">
             <strong>
                 Gameplay
             </strong>
         </span>
-                                </p>
-                                <ul>
-                                    <li>Basic Attacks that cleave and splash will now function more
+                                    </p>
+                                    <ul>
+                                        <li>Basic Attacks that cleave and splash will now function more
             consistently across all Heroes through various situations.</li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>Fixed an issue causing Minions to have their spawn increasingly delayed during the game.</li>
-                                </ul>
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li>Fixed an issue causing Minions to have their spawn increasingly delayed during the game.</li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
@@ -257,18 +265,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -278,7 +289,8 @@
                 <li><span class="undocumented"><s>Initial spawn delay reduced from 60 to 30 seconds.</s></span></li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -294,18 +306,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -315,7 +330,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -325,7 +340,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -341,18 +357,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 General
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Watch Towers
@@ -365,16 +384,16 @@
                         and one on the right</span>.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -384,7 +403,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -394,16 +413,16 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Doubloons
@@ -415,7 +434,7 @@
                 <li>You will now only drop half your Doubloons upon death (rounded down).</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Treasure Chests
@@ -430,7 +449,7 @@
                 </ul>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bombardment
@@ -440,7 +459,8 @@
                 <li>Bombardment now deals 20% reduced damage to Keeps and Cores.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -455,18 +475,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -476,7 +499,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -486,7 +509,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -501,18 +525,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -522,7 +549,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -532,7 +559,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -547,18 +575,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -568,7 +599,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -578,7 +609,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -593,18 +625,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -614,7 +649,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -624,16 +659,16 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Garden Terrors
@@ -698,7 +733,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -713,18 +749,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Recon Camp
@@ -734,7 +773,7 @@
                 <li><span class="undocumented"><s>Initial spawn delay reduced from 60 to 30 seconds.</s></span></li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Fortification Camp
@@ -744,7 +783,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Sentinel Camp
@@ -765,16 +804,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Payload
@@ -797,7 +836,8 @@
                 <li>Payload deals <span class="ptr-to-live"><s>30%</s> 20%</span> less damage to Core.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -812,18 +852,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -833,7 +876,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Sapper Camp
@@ -843,7 +886,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -853,7 +896,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -868,18 +912,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -889,7 +936,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -899,16 +946,16 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Guardians
@@ -921,7 +968,7 @@
                 <li>Guardians now have 20 Spell Armor.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Punishers
@@ -933,7 +980,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -948,18 +996,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -969,7 +1020,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -979,7 +1030,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -994,18 +1046,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -1015,7 +1070,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -1025,7 +1080,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1040,18 +1096,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Sapper Camp
@@ -1061,7 +1120,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1076,18 +1136,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -1097,7 +1160,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Fortification Camp
@@ -1107,7 +1170,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Support Camp
@@ -1117,7 +1180,8 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1132,18 +1196,21 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Mercenaries
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Siege Camp
@@ -1153,7 +1220,7 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Bruiser Camp
@@ -1163,16 +1230,16 @@
                 <li>Initial spawn delay reduced from 60 to 30 seconds.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #9900ff;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #9900ff;">
             <strong>
                 Objective
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #0099ff;">
                 <strong>
                     Warheads
@@ -1201,7 +1268,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1219,21 +1287,25 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span class="ptr-to-live">
                 Locust damage increased by 25%.
             </span>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1248,11 +1320,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1269,7 +1344,8 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1284,11 +1360,14 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1305,7 +1384,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1325,7 +1404,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1344,7 +1423,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1359,11 +1439,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1380,7 +1463,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1395,16 +1479,19 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        User Interface
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label user-interface-label" onclick="toggleSection('user-interface')">
+        User Interface
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="user-interface-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1421,14 +1508,18 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1446,7 +1537,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1463,7 +1554,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1480,7 +1571,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1495,11 +1587,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1516,7 +1611,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1533,7 +1628,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1548,11 +1644,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1581,7 +1680,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -1600,7 +1699,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1615,11 +1715,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -1642,7 +1745,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1657,11 +1761,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1681,7 +1788,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1698,7 +1805,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1713,11 +1821,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1737,7 +1848,7 @@ target.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -1754,7 +1865,8 @@ target.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1769,11 +1881,14 @@ target.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -1791,7 +1906,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -1808,7 +1923,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1825,7 +1940,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1840,16 +1956,19 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Brushstalker [Z]
             </strong>
@@ -1864,14 +1983,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -1889,7 +2008,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1904,11 +2024,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -1925,7 +2048,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1940,11 +2064,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -1961,7 +2088,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1976,11 +2104,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -2007,7 +2138,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -2027,7 +2158,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2042,11 +2174,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2066,7 +2201,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2083,7 +2218,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2126,7 +2261,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2141,11 +2277,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2162,7 +2301,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2179,7 +2318,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2209,7 +2348,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2224,16 +2364,19 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2259,14 +2402,18 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2283,7 +2430,7 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -2300,7 +2447,8 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2315,11 +2463,14 @@ interrupted when Deathwing hits another Deathwing with his Basic Attack.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2345,7 +2496,7 @@ consumed to be granted when the target gains Invulnerable, Stasis, or is
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -2368,7 +2519,7 @@ consumed to be granted when the target gains Invulnerable, Stasis, or is
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2398,7 +2549,7 @@ consumed to be granted when the target gains Invulnerable, Stasis, or is
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2420,7 +2571,7 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2442,7 +2593,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2457,11 +2609,14 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2484,7 +2639,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2499,11 +2655,14 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2520,7 +2679,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2535,11 +2695,14 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2549,7 +2712,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2564,16 +2728,19 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2590,14 +2757,18 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -2620,7 +2791,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2635,11 +2807,14 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2656,7 +2831,7 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2673,7 +2848,8 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2688,11 +2864,14 @@ reduction when a Branded target enters Stasis, gains Invulnerable, or is
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2710,7 +2889,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2725,11 +2905,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2746,7 +2929,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -2763,7 +2946,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2778,11 +2962,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -2802,7 +2989,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2825,7 +3012,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -2842,7 +3029,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2857,11 +3045,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -2884,7 +3075,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -2899,11 +3091,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -2937,7 +3132,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -2954,7 +3149,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -2974,7 +3169,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -3004,7 +3199,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3019,16 +3215,19 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Umbral Bind [W]
             </strong>
@@ -3040,7 +3239,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3055,11 +3255,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3092,7 +3295,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3109,7 +3312,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -3126,7 +3329,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3141,11 +3345,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -3172,7 +3379,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -3189,7 +3396,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3204,11 +3412,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3228,7 +3439,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3243,11 +3455,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3264,7 +3479,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3281,7 +3496,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3296,11 +3512,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3320,7 +3539,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3335,11 +3555,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3356,7 +3579,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3371,11 +3595,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -3392,7 +3619,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3415,7 +3642,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -3432,7 +3659,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3447,11 +3675,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3471,7 +3702,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3486,11 +3718,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -3510,7 +3745,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3525,11 +3761,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3546,7 +3785,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3563,7 +3802,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -3580,7 +3819,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3595,16 +3835,19 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3621,14 +3864,18 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -3645,7 +3892,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3675,7 +3922,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3690,16 +3938,19 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -3716,20 +3967,24 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Baleog's Basic Attack damage will now be properly affected by other damage modifiers when empowered by Explosive Attacks.
         </li>
-                                        <li>
+                                            <li>
             Fixed an issue that caused Olaf's charging attack to not gain the benefits of Nordic Attack Squad or Impatience is a Virtue.
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Olaf
             </strong>
@@ -3745,7 +4000,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Erik
             </strong>
@@ -3755,7 +4010,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong style="color: #0099ff;">
                 Baleog
             </strong>
@@ -3765,7 +4020,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -3782,7 +4037,7 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3799,7 +4054,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3814,16 +4070,19 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3854,14 +4113,18 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -3878,7 +4141,8 @@ the target when Kerrigan targets another Kerrigan at close range.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3893,11 +4157,14 @@ the target when Kerrigan targets another Kerrigan at close range.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -3921,7 +4188,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3936,11 +4204,14 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 13
             </strong>
@@ -3957,7 +4228,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -3972,11 +4244,14 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -3993,7 +4268,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4008,16 +4284,19 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Base
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong style="color: #0099ff;">
                 Holy Light [Q]
             </strong>
@@ -4030,14 +4309,14 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                        </ul>
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -4057,14 +4336,18 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -4081,7 +4364,7 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 16
             </strong>
@@ -4098,7 +4381,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4113,16 +4397,19 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -4142,7 +4429,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4157,11 +4445,14 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Base
             </strong>
@@ -4178,7 +4469,7 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -4195,7 +4486,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4210,16 +4502,19 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 10
             </strong>
@@ -4236,7 +4531,7 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -4253,14 +4548,18 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 4
             </strong>
@@ -4278,7 +4577,7 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -4296,7 +4595,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4311,11 +4611,14 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -4332,7 +4635,8 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4347,13 +4651,17 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li><span class="undocumented">Fixed an issue causing Reavers (Catapults on Alterac Pass)
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li><span class="undocumented">Fixed an issue causing Reavers (Catapults on Alterac Pass)
                 to not spawn a Skeletal Warrior when killed while Xul is nearby.</span></li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4368,16 +4676,19 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <strong style="color: rgb(153, 0, 255);">
+                                    <div class="updates-section">
+                                        <p>
+                                            <strong style="color: rgb(153, 0, 255);">
             Talents
         </strong>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <strong>
                 Level 1
             </strong>
@@ -4396,17 +4707,22 @@ current attack target, as well as the window before tracking resets.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Summons are now affected by Defense Matrix and Ultimate Evolution damage modifications.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4421,15 +4737,18 @@ current attack target, as well as the window before tracking resets.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Targets that enter the splash area between instances of Zarya's 
 Basic Attack hitting the primary target will no longer be hit instantly.
         </li>
-                                        <li>
+                                            <li>
             <strong>
                 Level 7
             </strong>
@@ -4451,7 +4770,8 @@ when Deep Burn grants Zarya Energy.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4466,11 +4786,14 @@ when Deep Burn grants Zarya Energy.
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             <strong>
                 Level 20
             </strong>
@@ -4487,7 +4810,8 @@ when Deep Burn grants Zarya Energy.
                 </li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -4526,7 +4850,16 @@ when Deep Burn grants Zarya Energy.
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

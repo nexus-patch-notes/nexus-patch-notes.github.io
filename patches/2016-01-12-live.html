@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2016-01-12 Live · Nexus Patch Notes
         </title>
@@ -105,19 +105,22 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Releases
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label releases-label" onclick="toggleSection('releases')">
+        Releases
+    </span>
                                     </h3>
-                                    <p>
-                                        Greymane, Lord of the Worgen,
+                                    <div class="releases-section">
+                                        <p>
+                                            Greymane, Lord of the Worgen,
         has been added to the Nexus and is now available for play!
         Read on for a brief overview of his Abilities.
-                                    </p>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Trait</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Curse of the Worgen</strong></span>
+                                        </p>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Trait</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Curse of the Worgen</strong></span>
             <ul>
                 <li>Use certain Abilities to shapeshift between Human and Worgen form.
                     <ul>
@@ -127,58 +130,59 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Human: Gilnean Cocktail (Q)</strong></span>
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Basic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Human: Gilnean Cocktail (Q)</strong></span>
             <ul>
                 <li>Hurl a flask that damages the first enemy hit, and explodes to deal
                     heavy damage to enemies behind the first in a cone.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Worgen: Razor Swipe (Q)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Worgen: Razor Swipe (Q)</strong></span>
             <ul>
                 <li>Swipe toward a direction, damaging enemies in front of you.
                 </li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Inner Beast (W)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Inner Beast (W)</strong></span>
             <ul>
                 <li>Gain 50% Attack Speed for 3 seconds. Basic Attacks refresh this duration.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Human: Darkflight (E)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Human: Darkflight (E)</strong></span>
             <ul>
                 <li>Shapeshift into a Worgen, and leap at and damage an enemy.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Worgen: Disengage (E)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Worgen: Disengage (E)</strong></span>
             <ul>
                 <li>Shapeshift into a Human, and roll away in the specified direction.</li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
-                                    </p>
-                                    <ul>
-                                        <li><span style="color:#0099ff;"><strong>Go for the Throat (R)</strong></span>
+                                        </ul>
+                                        <p>
+                                            <span style="color:#9900ff;"><strong>Heroic Abilities</strong></span>
+                                        </p>
+                                        <ul>
+                                            <li><span style="color:#0099ff;"><strong>Go for the Throat (R)</strong></span>
             <ul>
                 <li>Shapeshift into a Worgen and leap at an enemy Hero, slashing the
                     target 3 times and dealing heavy damage. If this kills the target, Go for the Throat can be used
                     a second time within 10 seconds for free.</li>
             </ul>
         </li>
-                                        <li><span style="color:#0099ff;"><strong>Marked for the Kill (R)</strong></span>
+                                            <li><span style="color:#0099ff;"><strong>Marked for the Kill (R)</strong></span>
             <ul>
                 <li>Shapeshift into a Human and fire a shot that makes the first enemy
                     Hero it strikes Vulnerable for 5 seconds. Reactivate to shapeshift into a Worgen and leap at the
                     Hero.</li>
             </ul>
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -194,14 +198,18 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Bug Fixes
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                     </h3>
-                                    <ul>
-                                        <li>
+                                    <div class="bug-fixes-section">
+                                        <ul>
+                                            <li>
             Fixed an issue that made Leoric unable to walk through enemy Gates while in Undying form.
         </li>
-                                    </ul>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -240,7 +248,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

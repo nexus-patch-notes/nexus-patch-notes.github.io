@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2016-06-02 Live · Nexus Patch Notes
         </title>
@@ -105,33 +105,36 @@
                             </div>
                             <div class="section-html">
                                 <div>
-                                    <h3>
-                                        Updates
+                                    <h3 class="subcategory-title text-shadow">
+                                        <span class="subcategory-label updates-label" onclick="toggleSection('updates')">
+        Updates
+    </span>
                                     </h3>
-                                    <p>
-                                        <span style="color: #FFFFFF;">
+                                    <div class="updates-section">
+                                        <p>
+                                            <span style="color: #FFFFFF;">
             <strong>
                 Stats
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             Health increased from 1128 (+4% per level) to 1260 (+4% per level)
         </li>
-                                        <li>
+                                            <li>
             Health Regeneration increased from 2.4296 (+4% per level) to 2.625 (+4% per level)
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #FFFFFF;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #FFFFFF;">
             <strong>
                 Basic Abilities
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #3399ff;">
                 <strong>
                     Sand Blast (Q)
@@ -146,7 +149,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #3399ff;">
                 <strong>
                     Dragon's Breath (W)
@@ -161,16 +164,16 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <p>
-                                        <span style="color: #FFFFFF;">
+                                        </ul>
+                                        <p>
+                                            <span style="color: #FFFFFF;">
             <strong>
                 Talents
             </strong>
         </span>
-                                    </p>
-                                    <ul>
-                                        <li>
+                                        </p>
+                                        <ul>
+                                            <li>
             <span style="color: #3399ff;">
                 <strong>
                     Level 6
@@ -195,7 +198,7 @@
                 </li>
             </ul>
         </li>
-                                        <li>
+                                            <li>
             <span style="color: #3399ff;">
                 <strong>
                     Level 15
@@ -231,29 +234,30 @@
                 </li>
             </ul>
         </li>
-                                    </ul>
-                                    <blockquote>
-                                        <strong>
+                                        </ul>
+                                        <blockquote>
+                                            <strong>
             Developer Comment:
         </strong>
-                                        A Hero like Chromie is one that we would expect to come out with a lower than normal win rate. She has many
+                                            A Hero like Chromie is one that we would expect to come out with a lower than normal win rate. She has many
         counters, has a high skill floor, and requires her teammates to play around her poke style. Even anticipating
         the gradual increase in effectiveness as people figure her out, we think that she has room for buffs.
-                                        <br/>
-                                        <br/>
-                                        Chromie is the type of Hero who has high damage potential (and man, when she hits those home runs they're a
+                                            <br/>
+                                            <br/>
+                                            Chromie is the type of Hero who has high damage potential (and man, when she hits those home runs they're a
         sight to behold), but is also very inconsistent. She'll always be that way to a degree, which is by design.
         We're attempting to buff her damage throughput to offset this inability to pick her targets, without making her
         “one shot” potential any scarier than it is.
-                                        <br/>
-                                        <br/>
-                                        We've increased her Health slightly as well so that she is a little more resistant to incidental damage. If
+                                            <br/>
+                                            <br/>
+                                            We've increased her Health slightly as well so that she is a little more resistant to incidental damage. If
         enemies find a way to close the gap and focus her down, her still relatively low Health and lack of escapes will
         allow teams to eliminate our terrifying gnome-dragon, as they should.
-                                    </blockquote>
-                                    <p style="text-align: center;">
-                                    </p>
-                                    <div class="blockquote">
+                                        </blockquote>
+                                        <p style="text-align: center;">
+                                        </p>
+                                        <div class="blockquote">
+                                        </div>
                                     </div>
                                 </div>
                             </div>
@@ -293,7 +297,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 

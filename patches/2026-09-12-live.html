@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.6" rel="stylesheet"/>
+        <link href="../style.css?v=1.7" rel="stylesheet"/>
         <title>
             2026-09-12 Live · Nexus Patch Notes
         </title>
@@ -92,38 +92,46 @@
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
-                                <h3>
-                                    Collection
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label collection-label" onclick="toggleSection('collection')">
+        Collection
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>
+                                <div class="collection-section">
+                                    <ul>
+                                        <li>
             <span class="undocumented">
                 Nexus Dire Wolf Mount added.
             </span>
         </li>
-                                    <li>
+                                        <li>
             <span class="undocumented">
                 BlizzCon 2026 Giveaway Portrait added.
             </span>
         </li>
-                                    <li>
+                                        <li>
             <span class="undocumented">
                 BlizzCon 2026 Logo Portrait added.
             </span>
         </li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                             <div>
-                                <h3>
-                                    Bug Fixes
+                                <h3 class="subcategory-title text-shadow">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+        Bug Fixes
+    </span>
                                 </h3>
-                                <ul>
-                                    <li>
+                                <div class="bug-fixes-section">
+                                    <ul>
+                                        <li>
             <span class="undocumented">
                 Fixed various tooltips related to the latest changes.
             </span>
         </li>
-                                </ul>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -161,7 +169,16 @@
     });
     </script>
     <script>
-        const CATEGORIES = ['general', 'battlegrounds', 'heroes'];
+        const CATEGORIES = [
+        'general',
+        'battlegrounds',
+        'heroes',
+        'collection',
+        'user-interface',
+        'releases',
+        'updates',
+        'bug-fixes'
+    ];
     const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
     const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
 
