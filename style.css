@@ -284,11 +284,15 @@ body {
     width: calc(100% - 20px - 20px - 2 * 2px); /* 100% - padding-left - padding-right - 2 * border-width */
     font-size: 16px;
     height: 18px;
-    padding: 8px 12px 8px 12px;
+    padding: 8px 12px 8px 34px;
     border: 2px solid var(--color-azure);
     background-color: lightblue;
     accent-color: lightblue;
     caret-color: var(--color-azure);
+    background-size: 20px;
+    background-image: url('images/icons/search.svg');
+    background-position: 8px;
+    background-repeat: no-repeat;
 }
 
 .links-table {
