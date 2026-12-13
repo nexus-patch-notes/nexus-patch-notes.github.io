@@ -72255,7 +72255,10 @@
     </script>
     <script>
         const tabNameValueMap = {
-        "patches": 1,"heroes": 2,"battlegrounds": 3,"supporters": 4
+            "patches": 1,
+            "heroes": 2,
+            "battlegrounds": 3,
+            "supporters": 4
     };
 
     document.addEventListener("DOMContentLoaded", () => {
@@ -72271,8 +72274,8 @@
         const totalTabs = document.querySelectorAll(".tab").length;
 
         for (let i = 1; i <= totalTabs; i++) {
-            const content = document.getElementById(`tab-content${i}`);
-            const tab = document.getElementById(`tab${i}`);
+            const content = document.getElementById(`tab-content` + i);
+            const tab = document.getElementById(`tab` + i);
 
             if (i === selectedIndex) {
                 content.style.display = "";
