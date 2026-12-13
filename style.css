@@ -283,7 +283,8 @@ body {
 .input-box {
     width: calc(100% - 20px - 20px - 2 * 2px); /* 100% - padding-left - padding-right - 2 * border-width */
     font-size: 16px;
-    padding: 12px 20px 12px 20px;
+    height: 18px;
+    padding: 8px 12px 8px 12px;
     border: 2px solid var(--color-azure);
     background-color: lightblue;
     accent-color: lightblue;
