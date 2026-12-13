@@ -339,26 +339,6 @@
             "version_number": "2.55.13.95213"
         }
     },
-    "Jaina": {
-        "last_updated": {
-            "patch_date": "2026-02-10",
-            "version_number": "2.55.15.96370"
-        },
-        "last_changed": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
-        }
-    },
-    "Johanna": {
-        "last_updated": {
-            "patch_date": "2026-07-20",
-            "version_number": "2.55.17.97605"
-        },
-        "last_changed": {
-            "patch_date": "2026-07-20",
-            "version_number": "2.55.17.97605"
-        }
-    },
     "Junkrat": {
         "last_updated": {
             "patch_date": "2024-05-21",
@@ -367,16 +347,6 @@
         "last_changed": {
             "patch_date": "2026-11-23",
             "version_number": "2.57.1.98746"
-        }
-    },
-    "Kael'thas": {
-        "last_updated": {
-            "patch_date": "2026-02-10",
-            "version_number": "2.55.15.96370"
-        },
-        "last_changed": {
-            "patch_date": "2026-04-20",
-            "version_number": "2.55.16.96846"
         }
     },
     "Kel'Thuzad": {
@@ -397,16 +367,6 @@
         "last_changed": {
             "patch_date": "2026-12-07",
             "version_number": "2.57.1.98858"
-        }
-    },
-    "Kharazim": {
-        "last_updated": {
-            "patch_date": "2025-03-12",
-            "version_number": "2.55.10.93810"
-        },
-        "last_changed": {
-            "patch_date": "2025-09-30",
-            "version_number": "2.55.13.95213"
         }
     },
     "Leoric": {
@@ -430,16 +390,6 @@
         }
     },
     "Li-Ming": {
-        "last_updated": {
-            "patch_date": "2025-12-01",
-            "version_number": "2.55.14.95774"
-        },
-        "last_changed": {
-            "patch_date": "2025-12-01",
-            "version_number": "2.55.14.95774"
-        }
-    },
-    "Lt. Morales": {
         "last_updated": {
             "patch_date": "2025-12-01",
             "version_number": "2.55.14.95774"
@@ -847,16 +797,6 @@
         "last_changed": {
             "patch_date": "2026-12-07",
             "version_number": "2.57.1.98858"
-        }
-    },
-    "Xul": {
-        "last_updated": {
-            "patch_date": "2026-07-20",
-            "version_number": "2.55.17.97605"
-        },
-        "last_changed": {
-            "patch_date": "2026-11-23",
-            "version_number": "2.57.1.98746"
         }
     },
     "Yrel": {
