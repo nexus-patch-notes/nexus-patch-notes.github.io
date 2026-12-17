@@ -73,7 +73,7 @@ ol {
     border-style: solid;
     border-radius: .3em;
     border-width: 2px;
-    margin: 16px;
+    margin-bottom: 16px;
     scroll-margin-top: calc(60px + 2px + 16px);
 }
 
@@ -167,6 +167,7 @@ body {
 
 .main-content {
     width: min(100vw, 100%);
+    padding-top: 16px;
     margin-bottom: -12px;  /* To keep the footer not too far from the bottom */
 }
 
@@ -175,18 +176,14 @@ body {
     padding-bottom: 5px;
 }
 
-#tab-content2,
-#tab-content3 {
+.heroes-list,
+.battlegrounds-list {
     width: min(95vw, 928px);
-    margin-top: 16px;
     margin-left: auto;
     margin-right: auto;
 }
 
-#tab-content1,
-#tab-content4,
-.panels-list,
-.patch-notes {
+.main-content {
     width: min(100vw, 958px);
     margin-left: auto;
     margin-right: auto;
@@ -198,7 +195,7 @@ body {
 
 .main-content>.panels-list,
 .main-content>.patch-notes {
-    margin-top: calc(60px + 2px + 16px);
+    margin-top: calc(60px + 2px);
 }
 
 .patch-notes {
@@ -281,7 +278,7 @@ body {
 }
 
 .input-box {
-    width: calc(100% - 20px - 20px - 2 * 2px); /* 100% - padding-left - padding-right - 2 * border-width */
+    width: calc(100% - 20px - 20px - 2 * 2px - 6px); /* 100% - padding-left - padding-right - 2 * border-width - manual-fix */
     font-size: 16px;
     height: 18px;
     padding: 8px 12px 8px 34px;
@@ -452,6 +449,13 @@ td>.icon-circle {
     row-gap: 12px;
 }
 
+.grid-layout {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .subject-title {
     position: relative;
     line-height: calc(30px + 2px);
@@ -465,6 +469,11 @@ td>.icon-circle {
     width: 42px;
     border-radius: 20%;
     border: 2px solid var(--color-bluewood);
+}
+
+.icon-square.disabled {
+    filter: saturate(0%);
+    opacity: 20%;
 }
 
 .section-label>.icon-square {
@@ -487,6 +496,7 @@ td>.icon-circle {
     text-decoration: none;
 }
 
+.icon-square:not(.disabled):hover,
 .icon-link:hover>.icon-wrap>.icon-square {
     border-color: var(--color-azure);
 }
@@ -833,6 +843,13 @@ th .sort-icon {
 
 .link-card.interactive>h4 {
     display: none;
+}
+
+.role-card,
+.rotation-card {
+    display: flex;
+    gap: 5px;
+    align-items: center;
 }
 
 .svg {
