@@ -3506,6 +3506,14 @@
         <div class="svg hover" id="BackToTop">
         </div>
     </body>
+    <script>
+        try {
+                if (localStorage.getItem("details") === "hidden") {
+                    document.querySelectorAll(".toggle").forEach(el => el.classList.toggle("hidden"));
+                    document.documentElement.dataset.detailsApplied = "1";
+                }
+            } catch {}
+    </script>
     <script defer="" src="scripts/search-heroes.js">
     </script>
     <script defer="" src="scripts/table-links.js">

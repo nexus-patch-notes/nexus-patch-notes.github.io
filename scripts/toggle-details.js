@@ -32,7 +32,12 @@ function restoreDetailsState() {
     if (!key) return;
     try {
         if (localStorage.getItem(key) === "hidden" && !detailsToggled) {
-            toggleDetails();
+            if (document.documentElement.dataset.detailsApplied) {
+                // The inline script already applied it before first paint
+                detailsToggled = true;
+            } else {
+                toggleDetails();
+            }
         }
     } catch {
         // Storage unavailable: keep the default state
