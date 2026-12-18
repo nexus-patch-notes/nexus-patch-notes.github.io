@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="List of all Battlegrounds from Heroes of the Storm. Sort by Release Date, Last Updated, or Last Changed." name="description"/>
+        <meta content="Nexus Patch Notes · Battlegrounds" property="og:title"/>
+        <meta content="List of all Battlegrounds from Heroes of the Storm. Sort by Release Date, Last Updated, or Last Changed." property="og:description"/>
+        <meta content="https://nexus-patch-notes.github.io/images/assets/logo.png" property="og:image"/>
+        <meta content="https://nexus-patch-notes.github.io/battlegrounds.html" property="og:url"/>
+        <meta content="website" property="og:type"/>
+        <meta content="Nexus Patch Notes" property="og:site_name"/>
+        <meta content="JrPVjGOFJBJqgBFHQDCkagy0SgCnHJX8h0X0zwJc9SI" name="google-site-verification"/>
+        <link href="style.css?v=3.0" rel="stylesheet"/>
+        <title>
+            Nexus Patch Notes · Battlegrounds
+        </title>
+        <link href="images/assets/logo.png" rel="icon" type="image/x-icon"/>
+        <link href="https://nexus-patch-notes.github.io/battlegrounds.html" rel="canonical"/>
+        <script type="speculationrules">
+            {"prerender": [{"where": {"href_matches": "/index.html"}, "eagerness": "moderate"}]}
+        </script>
+    </head>
+    <body>
+        <div class="banner-panel">
+            <img alt="Nexus Patch Notes" aria-hidden="true" height="134" id="banner" src="images/assets/banner.png" width="420"/>
+        </div>
+        <div class="navigation-bar sticky">
+            <div class="left-menu">
+                <a href="index.html" title="Home">
+            <img alt="Home" aria-hidden="true" class="svg hover" height="30" src="images/icons/home.svg" width="30"/>
+        </a>
+            </div>
+            <div class="center-menu">
+                <div class="tabs unselectable">
+                    <a class="tab" href="index.html" id="tab1">
+    <label class="text-shadow">Patches</label>
+</a>
+                    <a class="tab" href="heroes.html" id="tab2">
+    <label class="text-shadow">Heroes</label>
+</a>
+                    <a class="tab selected" id="tab3">
+    <label class="text-shadow">Battlegrounds</label>
+</a>
+                    <a class="tab" href="supporters.html" id="tab4">
+    <label class="text-shadow">Supporters</label>
+</a>
+                </div>
+            </div>
+            <div class="right-menu">
+                <div class="toggle-button">
+                    <img alt="Visible" aria-hidden="true" class="svg hover toggle" height="30" onclick="toggleDetails()" src="images/icons/table.svg" width="30">
+                        <img alt="Hidden" aria-hidden="true" class="svg hover toggle hidden" height="30" onclick="toggleDetails()" src="images/icons/grid.svg" width="30"/>
+                    </img>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div id="tab-content3">
+                <div class="toggle" id="battlegrounds-list">
+                    <input class="input-box" id="BattlegroundsInput" onkeyup="SearchBattlegrounds()" placeholder="Search by Name" type="text"/>
+                    <table class="links-table unselectable text-shadow" id="BattlegroundsTable">
+                        <tr class="header">
+                            <td class="column1">
+                            </td>
+                            <td class="column2" onclick="sortTable(1, this)">
+                                <span class="header-text">Battleground</span>
+                                <span class="sort-icon">▲</span>
+                            </td>
+                            <td class="column3" colspan="2" onclick="sortTable(2, this)">
+                                <span class="header-text">First Released</span>
+                                <span class="sort-icon"></span>
+                            </td>
+                            <td class="column5 tooltip-item" colspan="2" onclick="sortTable(4, this)">
+                                <span class="header-text">Last Updated</span>
+                                <span class="sort-icon"></span>
+                                <span class="tooltip-text">Bug Fixes are excluded.</span>
+                            </td>
+                            <td class="column7 tooltip-item" colspan="2" onclick="sortTable(6, this)">
+                                <span class="header-text">Last Changed</span>
+                                <span class="sort-icon"></span>
+                                <span class="tooltip-text">Bug Fixes are included.</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/alterac-pass.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/alterac-pass.png"/>
+                            </td>
+                            <td>
+                                Alterac Pass
+                            </td>
+                            <td>
+                                2018-06-12
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.34.0.65751</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2025-12-16
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95918</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/battlefield-of-eternity.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/battlefield-of-eternity.png"/>
+                            </td>
+                            <td>
+                                Battlefield of Eternity
+                            </td>
+                            <td>
+                                2015-06-30
+                            </td>
+                            <td>
+                                <span class="greyed-out">1.12.0.36144</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/braxis-holdout.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/braxis-holdout.png"/>
+                            </td>
+                            <td>
+                                Braxis Holdout
+                            </td>
+                            <td>
+                                2016-09-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">1.20.0.46158</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2026-02-19
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96443</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/blackhearts-bay.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/blackhearts-bay.png"/>
+                            </td>
+                            <td>
+                                Blackheart's Bay
+                            </td>
+                            <td>
+                                2014-03-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.2.5.29108</span>
+                            </td>
+                            <td>
+                                2026-04-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.16.96846</span>
+                            </td>
+                            <td>
+                                2026-04-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.16.96846</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/cursed-hollow.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/cursed-hollow.png"/>
+                            </td>
+                            <td>
+                                Cursed Hollow
+                            </td>
+                            <td>
+                                2014-03-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.2.5.29108</span>
+                            </td>
+                            <td>
+                                2026-02-10
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96370</span>
+                            </td>
+                            <td>
+                                2026-02-10
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96370</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/dragon-shire.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/dragon-shire.png"/>
+                            </td>
+                            <td>
+                                Dragon Shire
+                            </td>
+                            <td>
+                                2014-03-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.2.5.29108</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/garden-of-terror.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/garden-of-terror.png"/>
+                            </td>
+                            <td>
+                                Garden of Terror
+                            </td>
+                            <td>
+                                2014-07-23
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.2.5.31360</span>
+                            </td>
+                            <td>
+                                2026-09-28
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.57.0.98285</span>
+                            </td>
+                            <td>
+                                2026-09-28
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.57.0.98285</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/hanamura-temple.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/hanamura-temple.png"/>
+                            </td>
+                            <td>
+                                Hanamura Temple
+                            </td>
+                            <td>
+                                2017-04-25
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.25.0.52860</span>
+                            </td>
+                            <td>
+                                2026-07-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.17.97605</span>
+                            </td>
+                            <td>
+                                2026-07-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.17.97605</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/haunted-mines.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/haunted-mines.png"/>
+                            </td>
+                            <td>
+                                Haunted Mines
+                            </td>
+                            <td>
+                                2014-03-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.2.5.29108</span>
+                            </td>
+                            <td>
+                                2026-05-11
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.16.97039</span>
+                            </td>
+                            <td>
+                                2026-11-23
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.57.1.98746</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/infernal-shrines.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/infernal-shrines.png"/>
+                            </td>
+                            <td>
+                                Infernal Shrines
+                            </td>
+                            <td>
+                                2015-08-26
+                            </td>
+                            <td>
+                                <span class="greyed-out">1.13.2.37351</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/sky-temple.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/sky-temple.png"/>
+                            </td>
+                            <td>
+                                Sky Temple
+                            </td>
+                            <td>
+                                2015-01-13
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.8.0.33684</span>
+                            </td>
+                            <td>
+                                2026-02-10
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96370</span>
+                            </td>
+                            <td>
+                                2026-02-10
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96370</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/tomb-of-the-spider-queen.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/tomb-of-the-spider-queen.png"/>
+                            </td>
+                            <td>
+                                Tomb of the Spider Queen
+                            </td>
+                            <td>
+                                2015-03-24
+                            </td>
+                            <td>
+                                <span class="greyed-out">0.10.0.34659</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/towers-of-doom.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/towers-of-doom.png"/>
+                            </td>
+                            <td>
+                                Towers of Doom
+                            </td>
+                            <td>
+                                2015-11-17
+                            </td>
+                            <td>
+                                <span class="greyed-out">1.15.0.39153</span>
+                            </td>
+                            <td>
+                                2025-12-01
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.14.95774</span>
+                            </td>
+                            <td>
+                                2026-11-23
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.57.1.98746</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/volskaya-foundry.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/volskaya-foundry.png"/>
+                            </td>
+                            <td>
+                                Volskaya Foundry
+                            </td>
+                            <td>
+                                2017-09-26
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.28.0.57797</span>
+                            </td>
+                            <td>
+                                2026-02-10
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.15.96370</span>
+                            </td>
+                            <td>
+                                2026-09-28
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.57.0.98285</span>
+                            </td>
+                        </tr>
+                        <tr data-href="battlegrounds/warhead-junction.html">
+                            <td>
+                                <img class="icon-circle" src="images/battlegrounds/warhead-junction.png"/>
+                            </td>
+                            <td>
+                                Warhead Junction
+                            </td>
+                            <td>
+                                2016-09-27
+                            </td>
+                            <td>
+                                <span class="greyed-out">1.20.2.46690</span>
+                            </td>
+                            <td>
+                                2026-07-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.17.97605</span>
+                            </td>
+                            <td>
+                                2026-07-20
+                            </td>
+                            <td>
+                                <span class="greyed-out">2.55.17.97605</span>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="toggle hidden" id="panels-list">
+                    <div class="panel panel-about">
+                        <div class="panel-heading">
+                            <div class="rotation-card">
+                                <span class="rotation-icon"><img alt="Quick Match" class="svg" height="30" src="images/icons/quick-match.svg" width="30"/></span>
+                                <h4>
+                                    Quick Match
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="panel-body grid-layout">
+                            <a href="./battlegrounds/alterac-pass.html"><img alt="Alterac Pass" class="icon-square" height="42" src="images/battlegrounds/alterac-pass.png" width="42"/></a>
+                            <a href="./battlegrounds/battlefield-of-eternity.html"><img alt="Battlefield of Eternity" class="icon-square" height="42" src="images/battlegrounds/battlefield-of-eternity.png" width="42"/></a>
+                            <a href="./battlegrounds/braxis-holdout.html"><img alt="Braxis Holdout" class="icon-square" height="42" src="images/battlegrounds/braxis-holdout.png" width="42"/></a>
+                            <a href="./battlegrounds/blackhearts-bay.html"><img alt="Blackheart's Bay" class="icon-square" height="42" src="images/battlegrounds/blackhearts-bay.png" width="42"/></a>
+                            <a href="./battlegrounds/cursed-hollow.html"><img alt="Cursed Hollow" class="icon-square" height="42" src="images/battlegrounds/cursed-hollow.png" width="42"/></a>
+                            <a href="./battlegrounds/dragon-shire.html"><img alt="Dragon Shire" class="icon-square" height="42" src="images/battlegrounds/dragon-shire.png" width="42"/></a>
+                            <a href="./battlegrounds/garden-of-terror.html"><img alt="Garden of Terror" class="icon-square" height="42" src="images/battlegrounds/garden-of-terror.png" width="42"/></a>
+                            <a href="./battlegrounds/hanamura-temple.html"><img alt="Hanamura Temple" class="icon-square" height="42" src="images/battlegrounds/hanamura-temple.png" width="42"/></a>
+                            <a href="./battlegrounds/haunted-mines.html"><img alt="Haunted Mines" class="icon-square" height="42" src="images/battlegrounds/haunted-mines.png" width="42"/></a>
+                            <a href="./battlegrounds/infernal-shrines.html"><img alt="Infernal Shrines" class="icon-square" height="42" src="images/battlegrounds/infernal-shrines.png" width="42"/></a>
+                            <a href="./battlegrounds/sky-temple.html"><img alt="Sky Temple" class="icon-square" height="42" src="images/battlegrounds/sky-temple.png" width="42"/></a>
+                            <a href="./battlegrounds/tomb-of-the-spider-queen.html"><img alt="Tomb of the Spider Queen" class="icon-square" height="42" src="images/battlegrounds/tomb-of-the-spider-queen.png" width="42"/></a>
+                            <a href="./battlegrounds/towers-of-doom.html"><img alt="Towers of Doom" class="icon-square" height="42" src="images/battlegrounds/towers-of-doom.png" width="42"/></a>
+                            <a href="./battlegrounds/volskaya-foundry.html"><img alt="Volskaya Foundry" class="icon-square" height="42" src="images/battlegrounds/volskaya-foundry.png" width="42"/></a>
+                            <a href="./battlegrounds/warhead-junction.html"><img alt="Warhead Junction" class="icon-square" height="42" src="images/battlegrounds/warhead-junction.png" width="42"/></a>
+                        </div>
+                    </div>
+                    <div class="panel panel-about">
+                        <div class="panel-heading">
+                            <div class="rotation-card">
+                                <span class="rotation-icon"><img alt="Storm League" class="svg" height="30" src="images/icons/storm-league.svg" width="30"/></span>
+                                <h4>
+                                    Storm League
+                                </h4>
+                            </div>
+                        </div>
+                        <div class="panel-body grid-layout">
+                            <a href="./battlegrounds/alterac-pass.html"><img alt="Alterac Pass" class="icon-square" height="42" src="images/battlegrounds/alterac-pass.png" width="42"/></a>
+                            <a href="./battlegrounds/battlefield-of-eternity.html"><img alt="Battlefield of Eternity" class="icon-square" height="42" src="images/battlegrounds/battlefield-of-eternity.png" width="42"/></a>
+                            <a href="./battlegrounds/braxis-holdout.html"><img alt="Braxis Holdout" class="icon-square" height="42" src="images/battlegrounds/braxis-holdout.png" width="42"/></a>
+                            <img alt="Blackheart's Bay" class="icon-square disabled" height="42" src="images/battlegrounds/blackhearts-bay.png" width="42"/>
+                            <a href="./battlegrounds/cursed-hollow.html"><img alt="Cursed Hollow" class="icon-square" height="42" src="images/battlegrounds/cursed-hollow.png" width="42"/></a>
+                            <a href="./battlegrounds/dragon-shire.html"><img alt="Dragon Shire" class="icon-square" height="42" src="images/battlegrounds/dragon-shire.png" width="42"/></a>
+                            <a href="./battlegrounds/garden-of-terror.html"><img alt="Garden of Terror" class="icon-square" height="42" src="images/battlegrounds/garden-of-terror.png" width="42"/></a>
+                            <img alt="Hanamura Temple" class="icon-square disabled" height="42" src="images/battlegrounds/hanamura-temple.png" width="42"/>
+                            <a href="./battlegrounds/haunted-mines.html"><img alt="Haunted Mines" class="icon-square" height="42" src="images/battlegrounds/haunted-mines.png" width="42"/></a>
+                            <a href="./battlegrounds/infernal-shrines.html"><img alt="Infernal Shrines" class="icon-square" height="42" src="images/battlegrounds/infernal-shrines.png" width="42"/></a>
+                            <a href="./battlegrounds/sky-temple.html"><img alt="Sky Temple" class="icon-square" height="42" src="images/battlegrounds/sky-temple.png" width="42"/></a>
+                            <a href="./battlegrounds/tomb-of-the-spider-queen.html"><img alt="Tomb of the Spider Queen" class="icon-square" height="42" src="images/battlegrounds/tomb-of-the-spider-queen.png" width="42"/></a>
+                            <a href="./battlegrounds/towers-of-doom.html"><img alt="Towers of Doom" class="icon-square" height="42" src="images/battlegrounds/towers-of-doom.png" width="42"/></a>
+                            <a href="./battlegrounds/volskaya-foundry.html"><img alt="Volskaya Foundry" class="icon-square" height="42" src="images/battlegrounds/volskaya-foundry.png" width="42"/></a>
+                            <img alt="Warhead Junction" class="icon-square disabled" height="42" src="images/battlegrounds/warhead-junction.png" width="42"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p>© 2025 Nexus Patch Notes is a community-made website for helping Heroes of the Storm players to consult Patch Notes.
+    <br/>© 2014 Blizzard Entertainment, Inc. All rights reserved. Heroes of the Storm is a trademark of Blizzard Entertainment, Inc.</p>
+        </footer>
+        <div class="svg hover" id="BackToTop">
+        </div>
+    </body>
+    <script defer="" src="scripts/search-battlegrounds.js">
+    </script>
+    <script defer="" src="scripts/table-links.js">
+    </script>
+    <script defer="" src="scripts/sort-table.js">
+    </script>
+    <script defer="" src="scripts/toggle-details.js">
+    </script>
+    <script defer="" src="scripts/back-to-top.js">
+    </script>
+</html>

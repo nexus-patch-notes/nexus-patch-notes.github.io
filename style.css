@@ -184,7 +184,7 @@ body {
 }
 
 .main-content {
-    width: min(100vw, 958px);
+    width: min(95vw, 958px);
     margin-left: auto;
     margin-right: auto;
 }
@@ -609,6 +609,11 @@ details.ptr-to-live>summary:hover {
     color: var(--color-blaze);
 }
 
+.panel-patch {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+}
+
 .panel-body .undocumented {
     color: var(--color-blizzard);
 }
@@ -647,6 +652,7 @@ details.ptr-to-live>summary:hover {
     border-right: 20px solid transparent;
 }
 
+.tabs>a,
 .subject-title>a {
     color: var(--color-cyan);
     text-decoration: none;
@@ -1304,4 +1310,8 @@ a:hover {
     color: var(--color-azure);
     text-decoration: none;
     cursor: pointer;
+}
+
+@view-transition {
+    navigation: auto;
 }

@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=1.9" rel="stylesheet"/>
+        <link href="../style.css?v=3.0" rel="stylesheet"/>
         <title>
             2025-07-29 Live · Nexus Patch Notes
         </title>
@@ -3482,86 +3482,8 @@
         <div class="svg hover" id="BackToTop">
         </div>
     </body>
-    <script>
-        const btn = document.getElementById('BackToTop');
-
-    // Show/Hide on scroll
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 150) {
-            btn.classList.add('show');
-        } else {
-            btn.classList.remove('show');
-        }
-    });
-
-    // Smooth scroll to top
-    btn.addEventListener('click', () => {
-        window.scrollTo({
-            top: 0,
-            behavior: 'smooth'
-        });
-    });
+    <script defer="" src="../scripts/back-to-top.js">
     </script>
-    <script>
-        const CATEGORIES = [
-        'general',
-        'battlegrounds',
-        'heroes',
-        'collection',
-        'user-interface',
-        'new-releases',
-        'balance-updates',
-        'bug-fixes'
-    ];
-    const COLLAPSIBLE_SECTIONS_STORAGE_KEY = 'collapsible-sections';
-    const DEFAULT_STATES = Object.fromEntries(CATEGORIES.map(c => [c, 'expanded']));
-
-    function loadStates() {
-        try {
-            const saved = localStorage.getItem(COLLAPSIBLE_SECTIONS_STORAGE_KEY);
-            return saved ? { ...DEFAULT_STATES, ...JSON.parse(saved) } : DEFAULT_STATES;
-        } catch {
-            return DEFAULT_STATES;
-        }
-    }
-
-    function saveStates(states) {
-        try {
-            localStorage.setItem(COLLAPSIBLE_SECTIONS_STORAGE_KEY, JSON.stringify(states));
-        } catch {
-            // Fail silently when storage unavailable (e.g. private browsing quota exceeded)
-        }
-    }
-
-    function toggleSection(category) {
-        document.querySelectorAll('.' + category + '-section').forEach(el => {
-            el.classList.toggle('hidden');
-        });
-
-        document.querySelectorAll('.' + category + '-label').forEach(el => {
-            el.classList.toggle('collapsed');
-        });
-
-        const isCollapsed = document.querySelector('.' + category + '-section').classList.contains('hidden');
-        const states = loadStates();
-        states[category] = isCollapsed ? 'collapsed' : 'expanded';
-        saveStates(states);
-    }
-
-    function restoreSectionStates() {
-        const states = loadStates();
-        CATEGORIES.forEach(category => {
-            if (states[category] === 'collapsed') {
-                document.querySelectorAll('.' + category + '-section').forEach(el => {
-                    el.classList.add('hidden');
-                });
-                document.querySelectorAll('.' + category + '-label').forEach(el => {
-                    el.classList.add('collapsed');
-                });
-            }
-        });
-    }
-
-    document.addEventListener('DOMContentLoaded', restoreSectionStates);
+    <script defer="" src="../scripts/toggle-section.js">
     </script>
 </html>
