@@ -9,8 +9,8 @@
     const mapElement = document.getElementById("patch-chunk-map");
     const chunkOf = mapElement ? JSON.parse(mapElement.textContent) : {};
 
-    const BACKGROUND_DELAY = 2000; // ms to wait after the page has loaded
-    const BACKGROUND_INTERVAL = 1000; // ms between background chunks
+    const BACKGROUND_DELAY = 500; // ms to wait after the page has loaded
+    const BACKGROUND_INTERVAL = 250; // ms between background chunks
 
     const requests = {};
     let next = 1;
