@@ -1109,21 +1109,26 @@ input[type="checkbox"]:checked::before {
 
 .tooltip-text {
     display: none;
-    width: fit-content;
-    background-color: lightblue;
-    color: black;
+    width: max-content;
+    background-color: var(--color-elephant);
+    color: var(--color-azure);
     border-radius: 2px;
     border-style: solid;
     border-width: 2px;
     border-color: var(--color-azure);
     position: absolute;
-    left: -45px;
+    left: 50%;
+    transform: translateX(-50%);
     padding: 8px;
     z-index: 1;
     text-shadow: none;
     font-weight: normal;
     font-size: 14px;
     font-variant-caps: normal;
+}
+
+td>.tooltip-text {
+    left: 25%;
 }
 
 .tooltip-item:hover .tooltip-text {
@@ -1141,6 +1146,7 @@ input[type="checkbox"]:checked::before {
     border-style: solid;
     border-color: transparent transparent var(--color-azure) transparent;
 }
+
 
 .patch-notes {
     align-items: normal;
