@@ -112,15 +112,47 @@
         if (target) target.scrollIntoView();
     }
 
-    // In-page search only sees what is loaded, so load everything when the
-    // visitor starts searching. The shortcut itself is left alone, and chunks
-    // are downloaded in parallel and then added in order.
+    // In-page search only sees what is loaded, so everything has to be in the
+    // page when the visitor searches. Chunks are downloaded in parallel and
+    // then added in order.
+    function loadEverything() {
+        names.forEach((_, index) => request(index).catch(() => {}));
+        return loadUpTo(total);
+    }
+
+    // Desktop: load everything when the visitor starts searching. The shortcut
+    // itself is left alone.
     window.addEventListener("keydown", (event) => {
         const isFind = (event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "f";
         if (!isFind && event.key !== "F3") return;
-        names.forEach((_, index) => request(index).catch(() => {}));
-        loadUpTo(total);
+        loadEverything();
     });
+
+    // Mobile: "Find in page" opens from the browser menu and fires no event the
+    // page can listen to. So load everything on signals that usually come
+    // before a search instead: the first touch on the page, and the on-screen
+    // keyboard opening (the visual viewport shrinks) when the find bar is used
+    // without touching the page first. A false alarm only loads the remaining
+    // chunks a little earlier than the background loader would.
+    let everythingRequested = false;
+    function loadEverythingOnce() {
+        if (everythingRequested) return;
+        everythingRequested = true;
+        loadEverything();
+    }
+
+    window.addEventListener("touchstart", loadEverythingOnce, { once: true, passive: true });
+
+    if (window.visualViewport) {
+        window.visualViewport.addEventListener("resize", () => {
+            const viewport = window.visualViewport;
+            // Ignore pinch zoom (scale > 1) and the small changes caused by
+            // the browser's address bar hiding while scrolling.
+            if (viewport.scale <= 1 && viewport.height < window.innerHeight * 0.8) {
+                loadEverythingOnce();
+            }
+        });
+    }
 
     watchSentinel();
     goToHash();
