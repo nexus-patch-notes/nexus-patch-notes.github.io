@@ -36,6 +36,17 @@ function hasUnloadedPatches() {
 }
 
 function updateWarning() {
+    if (!warningDiv) return;
+
+    // No Patch Type selected: nothing can ever match, so warn right away,
+    // even while older patches are still loading in the background.
+    if (![...checkboxes].some(cb => cb.checked)) {
+        warningDiv.classList.remove('hidden');
+        return;
+    }
+
+    // Some types are selected, but older patches that have not been loaded
+    // yet may still match: do not warn until everything is in the page.
     if (hasUnloadedPatches()) {
         warningDiv.classList.add('hidden');
         return;
