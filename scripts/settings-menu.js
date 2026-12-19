@@ -40,9 +40,13 @@ function applyPatchTypeStates(root = document) {
     if (!menu) return;
 
     const button = menu.querySelector('.settings-button');
-    const items = [...menu.querySelectorAll('.settings-item')];
+    const allItems = [...menu.querySelectorAll('.settings-item')];
+    const allButtons = allItems.filter(item => item.classList.contains('settings-all'));
+    const items = allItems.filter(item => !item.classList.contains('settings-all'));
 
-    // Checked = expanded, unchecked = collapsed.
+    // Checked = expanded, unchecked = collapsed. The "All" row of each group is
+    // checked when every entry is expanded, unchecked when every entry is
+    // collapsed and "mixed" otherwise.
     function refreshItems() {
         const sectionStates = loadStates();
         const collapsedTypes = loadCollapsedPatchTypes();
@@ -53,6 +57,26 @@ function applyPatchTypeStates(root = document) {
                 : sectionStates[id] === 'collapsed';
             item.setAttribute('aria-checked', String(!isCollapsed));
         });
+
+        allButtons.forEach(allButton => {
+            const groupItems = items.filter(item => item.dataset.group === allButton.dataset.group);
+            const expanded = groupItems.filter(item => item.getAttribute('aria-checked') === 'true').length;
+            const state = expanded === groupItems.length ? 'true' : expanded === 0 ? 'false' : 'mixed';
+            allButton.setAttribute('aria-checked', state);
+        });
+    }
+
+    // Collapses or expands the given entries of one group at once.
+    function setGroupItems(group, groupItems, collapse) {
+        if (group === 'types') {
+            const ids = groupItems.map(item => item.dataset.id);
+            const collapsed = loadCollapsedPatchTypes().filter(type => !ids.includes(type));
+            if (collapse) collapsed.push(...ids);
+            saveCollapsedPatchTypes(collapsed);
+            applyPatchTypeStates();
+        } else {
+            groupItems.forEach(item => setSection(item.dataset.id, collapse));
+        }
     }
 
     function setOpen(isOpen) {
@@ -67,17 +91,15 @@ function applyPatchTypeStates(root = document) {
         const item = event.target.closest('.settings-item');
         if (!item) return;
 
-        const { group, id } = item.dataset;
+        const { group } = item.dataset;
+
+        // Only everything expanded collapses the group; "mixed" or collapsed expands it.
         const collapse = item.getAttribute('aria-checked') === 'true';
 
-        if (group === 'types') {
-            const collapsed = loadCollapsedPatchTypes().filter(type => type !== id);
-            if (collapse) collapsed.push(id);
-            saveCollapsedPatchTypes(collapsed);
-            applyPatchTypeStates();
-        } else {
-            setSection(id, collapse);
-        }
+        const targets = item.classList.contains('settings-all')
+            ? items.filter(other => other.dataset.group === group)
+            : [item];
+        setGroupItems(group, targets, collapse);
         refreshItems();
     });
 

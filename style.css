@@ -1045,11 +1045,19 @@ input[type="checkbox"]:checked::before {
 }
 
 .settings-item[aria-checked="true"] .settings-check {
-    background: var(--color-azure);
+    background: var(--color-verdant);
 }
 
 .settings-item[aria-checked="true"] .settings-check::before {
     content: "✓";
+}
+
+.settings-item[aria-checked="mixed"] .settings-check {
+    background: var(--color-azure);
+}
+
+.settings-item[aria-checked="mixed"] .settings-check::before {
+    content: "–";
 }
 
 /* Collapsed Patch Type: only the panel heading stays visible */
