@@ -1,38 +1,91 @@
-// Cogwheel menu: expand/collapse Patch Types, Categories and Subcategories.
+// Cogwheel menu: expand/collapse (and hide) Patch Types, Categories and Subcategories.
 // Needs toggle-section.js (loadStates, setSection, ...) to be loaded first.
 
-const COLLAPSED_PATCH_TYPES_STORAGE_KEY = 'collapsed-patch-types';
+const PATCH_TYPES = ['alpha', 'beta', 'ptr', 'hotfix', 'live', 'revert'];
+const PATCH_TYPE_STATES_STORAGE_KEY = 'patch-type-states';
+const LEGACY_COLLAPSED_PATCH_TYPES_STORAGE_KEY = 'collapsed-patch-types';
 
-function loadCollapsedPatchTypes() {
+// States of each group, in the order a click cycles through them.
+// Only Patch Types can be hidden; Categories and Subcategories are expanded or collapsed.
+const STATE_CYCLES = {
+    types: ['expanded', 'collapsed', 'hidden'],
+    categories: ['expanded', 'collapsed'],
+    subcategories: ['expanded', 'collapsed'],
+};
+
+const STATE_LABELS = {
+    expanded: 'Expanded',
+    collapsed: 'Collapsed',
+    hidden: 'Hidden',
+    mixed: 'Mixed',
+};
+
+// Returns { alpha: 'collapsed', beta: 'hidden', ... }. Missing types are expanded.
+function loadPatchTypeStates() {
     try {
-        const saved = JSON.parse(localStorage.getItem(COLLAPSED_PATCH_TYPES_STORAGE_KEY));
-        return Array.isArray(saved) ? saved : [];
+        const saved = JSON.parse(localStorage.getItem(PATCH_TYPE_STATES_STORAGE_KEY));
+        if (saved && typeof saved === 'object' && !Array.isArray(saved)) return saved;
+
+        // Previous version: a list of collapsed Patch Types
+        const legacy = JSON.parse(localStorage.getItem(LEGACY_COLLAPSED_PATCH_TYPES_STORAGE_KEY));
+        if (Array.isArray(legacy)) {
+            return Object.fromEntries(legacy.map(type => [type, 'collapsed']));
+        }
     } catch {
-        return [];
+        // Fall through to the defaults
     }
+    return {};
 }
 
-function saveCollapsedPatchTypes(patchTypes) {
+function savePatchTypeStates(states) {
     try {
-        localStorage.setItem(COLLAPSED_PATCH_TYPES_STORAGE_KEY, JSON.stringify(patchTypes));
+        localStorage.setItem(PATCH_TYPE_STATES_STORAGE_KEY, JSON.stringify(states));
     } catch {
         // Fail silently when storage is unavailable
     }
 }
 
-// Collapses the body of every Patch panel of the saved Patch Types inside `root`
-// (the whole document, or panels that were loaded later). Uses its own class
-// instead of "hidden", because toggleDetails() flips "hidden" on every ".toggle".
+function getPatchTypeState(states, type) {
+    return STATE_CYCLES.types.includes(states[type]) ? states[type] : 'expanded';
+}
+
+// Shows the "No results found" warning when no Patch is left to look at.
+function updateEmptyWarning() {
+    const warnings = document.querySelectorAll('.warning.checkbox');
+    if (warnings.length === 0) return;
+
+    const states = loadPatchTypeStates();
+    const allTypesHidden = PATCH_TYPES.every(type => getPatchTypeState(states, type) === 'hidden');
+
+    // Also covers pages where only some types exist. While more Patches can still
+    // be loaded (see load-chunks.js), an empty page is not final.
+    const panels = [...document.querySelectorAll(
+        PATCH_TYPES.map(type => '.panel-patch.toggle-' + type).join(',')
+    )];
+    const hasVisiblePanel = panels.some(panel => !panel.classList.contains('type-hidden'));
+    const hasMoreToLoad = document.getElementById('load-more-sentinel') !== null;
+    const isEmpty = panels.length > 0 && !hasVisiblePanel && !hasMoreToLoad;
+
+    warnings.forEach(warning => warning.classList.toggle('visible', allTypesHidden || isEmpty));
+}
+
+// Applies the saved Patch Type states to the panels inside `root` (the whole
+// document, or panels that were loaded later). Collapsing and hiding use their
+// own classes instead of "hidden", because toggleDetails() flips "hidden" on
+// every ".toggle".
 function applyPatchTypeStates(root = document) {
-    const collapsed = loadCollapsedPatchTypes();
-    ['alpha', 'beta', 'ptr', 'hotfix', 'live', 'revert'].forEach(type => {
+    const states = loadPatchTypeStates();
+    PATCH_TYPES.forEach(type => {
         const selector = '.panel-patch.toggle-' + type;
+        const state = getPatchTypeState(states, type);
         const panels = [...root.querySelectorAll(selector)];
         if (root.matches && root.matches(selector)) panels.push(root);
         panels.forEach(panel => {
-            panel.classList.toggle('type-collapsed', collapsed.includes(type));
+            panel.classList.toggle('type-collapsed', state === 'collapsed');
+            panel.classList.toggle('type-hidden', state === 'hidden');
         });
     });
+    updateEmptyWarning();
 }
 
 (() => {
@@ -44,38 +97,45 @@ function applyPatchTypeStates(root = document) {
     const allButtons = allItems.filter(item => item.classList.contains('settings-all'));
     const items = allItems.filter(item => !item.classList.contains('settings-all'));
 
-    // Checked = expanded, unchecked = collapsed. The "All" row of each group is
-    // checked when every entry is expanded, unchecked when every entry is
-    // collapsed and "mixed" otherwise.
+    const getGroupItems = group => items.filter(item => item.dataset.group === group);
+
+    function getState(item) {
+        const { group, id } = item.dataset;
+        if (group === 'types') return getPatchTypeState(loadPatchTypeStates(), id);
+        return loadStates()[id] === 'collapsed' ? 'collapsed' : 'expanded';
+    }
+
+    function showState(element, state) {
+        element.dataset.state = state;
+        element.title = STATE_LABELS[state];
+        element.setAttribute('aria-checked', state === 'expanded' ? 'true' : state === 'mixed' ? 'mixed' : 'false');
+    }
+
+    // The "All" row of a group shows the state shared by every entry, or "mixed".
     function refreshItems() {
-        const sectionStates = loadStates();
-        const collapsedTypes = loadCollapsedPatchTypes();
-        items.forEach(item => {
-            const { group, id } = item.dataset;
-            const isCollapsed = group === 'types'
-                ? collapsedTypes.includes(id)
-                : sectionStates[id] === 'collapsed';
-            item.setAttribute('aria-checked', String(!isCollapsed));
-        });
+        items.forEach(item => showState(item, getState(item)));
 
         allButtons.forEach(allButton => {
-            const groupItems = items.filter(item => item.dataset.group === allButton.dataset.group);
-            const expanded = groupItems.filter(item => item.getAttribute('aria-checked') === 'true').length;
-            const state = expanded === groupItems.length ? 'true' : expanded === 0 ? 'false' : 'mixed';
-            allButton.setAttribute('aria-checked', state);
+            const states = getGroupItems(allButton.dataset.group).map(item => item.dataset.state);
+            const isShared = states.length > 0 && states.every(state => state === states[0]);
+            showState(allButton, isShared ? states[0] : 'mixed');
         });
     }
 
-    // Collapses or expands the given entries of one group at once.
-    function setGroupItems(group, groupItems, collapse) {
+    function getNextState(group, state) {
+        const cycle = STATE_CYCLES[group];
+        return cycle[(cycle.indexOf(state) + 1) % cycle.length];
+    }
+
+    // Puts the given entries of one group in the same state.
+    function setGroupItems(group, groupItems, state) {
         if (group === 'types') {
-            const ids = groupItems.map(item => item.dataset.id);
-            const collapsed = loadCollapsedPatchTypes().filter(type => !ids.includes(type));
-            if (collapse) collapsed.push(...ids);
-            saveCollapsedPatchTypes(collapsed);
+            const states = loadPatchTypeStates();
+            groupItems.forEach(item => { states[item.dataset.id] = state; });
+            savePatchTypeStates(states);
             applyPatchTypeStates();
         } else {
-            groupItems.forEach(item => setSection(item.dataset.id, collapse));
+            groupItems.forEach(item => setSection(item.dataset.id, state === 'collapsed'));
         }
     }
 
@@ -93,13 +153,17 @@ function applyPatchTypeStates(root = document) {
 
         const { group } = item.dataset;
 
-        // Only everything expanded collapses the group; "mixed" or collapsed expands it.
-        const collapse = item.getAttribute('aria-checked') === 'true';
-
-        const targets = item.classList.contains('settings-all')
-            ? items.filter(other => other.dataset.group === group)
-            : [item];
-        setGroupItems(group, targets, collapse);
+        if (item.classList.contains('settings-all')) {
+            // Every entry in the same state moves on to the next state together;
+            // mixed entries are first brought back to the first state.
+            const groupItems = getGroupItems(group);
+            const states = groupItems.map(getState);
+            const isShared = states.every(state => state === states[0]);
+            const next = isShared ? getNextState(group, states[0]) : STATE_CYCLES[group][0];
+            setGroupItems(group, groupItems, next);
+        } else {
+            setGroupItems(group, [item], getNextState(group, getState(item)));
+        }
         refreshItems();
     });
 

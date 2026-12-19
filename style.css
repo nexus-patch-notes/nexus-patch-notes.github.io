@@ -1044,20 +1044,40 @@ input[type="checkbox"]:checked::before {
     content: "✗";
 }
 
-.settings-item[aria-checked="true"] .settings-check {
+.settings-item[data-state="expanded"] .settings-check {
     background: var(--color-verdant);
 }
 
-.settings-item[aria-checked="true"] .settings-check::before {
+.settings-item[data-state="expanded"] .settings-check::before {
     content: "✓";
 }
 
-.settings-item[aria-checked="mixed"] .settings-check {
+.settings-item[data-state="collapsed"] .settings-check {
     background: var(--color-azure);
 }
 
-.settings-item[aria-checked="mixed"] .settings-check::before {
+.settings-item[data-state="collapsed"] .settings-check::before {
     content: "–";
+}
+
+.settings-item[data-state="mixed"] .settings-check {
+    background: var(--color-orange);
+}
+
+.settings-item[data-state="mixed"] .settings-check::before {
+    content: "?";
+}
+
+.panel.type-hidden {
+    display: none;
+}
+
+.warning.checkbox {
+    display: none;
+}
+
+.warning.checkbox.visible {
+    display: block;
 }
 
 /* Collapsed Patch Type: only the panel heading stays visible */
