@@ -979,7 +979,7 @@ input[type="checkbox"]:checked::before {
     position: absolute;
     top: calc(100% + 36px);
     right: 0px;
-    min-width: 150px;
+    min-width: 155px;
     max-height: calc(100vh - 100px);
     overflow-y: auto;
     color: black;
@@ -1023,7 +1023,7 @@ input[type="checkbox"]:checked::before {
 }
 
 .settings-item:hover {
-    text-decoration: underline;
+    font-weight: bold;
 }
 
 /* Same look as the Patch Type checkboxes */
