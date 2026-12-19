@@ -235,6 +235,9 @@ body {
 }
 
 .right-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     margin-right: 34px;
 }
 
@@ -931,54 +934,6 @@ th .sort-icon {
     border-radius: 6px;
 }
 
-#patch-dropdown {
-    position: absolute;
-    right: calc(24px * 2 + 30px);
-    bottom: 12px;
-}
-
-.dropdown {
-    position: relative;
-    display: inline-block;
-}
-
-.dropdown-button {
-    cursor: pointer;
-    color: #4f636a;
-    background:  lightblue;
-    border: 2px solid var(--color-azure);
-    padding: 8px 12px;
-    width: 110px;
-}
-
-.dropdown-content {
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 0px;
-    color: black;
-    background: lightblue;
-    border: 2px solid var(--color-azure);
-    padding: 8px;
-    min-width: calc(110px + 8px);
-    z-index: 10;
-    margin-top: 5px;
-}
-
-.dropdown-cursor {
-    padding-left: 9px;
-}
-
-.dropdown.open .dropdown-content {
-    display: flex;
-    flex-direction: column;
-}
-
-.dropdown-content>div {
-    margin: 4px 0;
-    cursor: pointer;
-}
-
 input[type="checkbox"] {
     appearance: none;
     width: 18px;
@@ -1003,6 +958,107 @@ input[type="checkbox"]:checked {
 
 input[type="checkbox"]:checked::before {
     content: "✓";
+}
+
+.settings-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.settings-button {
+    display: flex;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.settings-content {
+    display: none;
+    position: absolute;
+    top: calc(100% + 36px);
+    right: 0px;
+    min-width: 150px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    color: black;
+    background: lightblue;
+    border: 2px solid var(--color-azure);
+    padding: 8px;
+    z-index: 10;
+}
+
+.settings-menu.open .settings-content {
+    display: block;
+    right: -14px;
+}
+
+.settings-group+.settings-group {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.settings-title {
+    margin-bottom: 4px;
+    font-weight: bold;
+    font-variant-caps: small-caps;
+    color: var(--color-bluewood);
+}
+
+.settings-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 4px 0;
+    border: none;
+    background: none;
+    font: inherit;
+    color: inherit;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.settings-item:hover {
+    text-decoration: underline;
+}
+
+/* Same look as the Patch Type checkboxes */
+.settings-check {
+    flex: none;
+    display: inline-grid;
+    place-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #ff4d4d;
+}
+
+.settings-check::before {
+    content: "✗";
+}
+
+.settings-item[aria-checked="true"] .settings-check {
+    background: var(--color-azure);
+}
+
+.settings-item[aria-checked="true"] .settings-check::before {
+    content: "✓";
+}
+
+/* Collapsed Patch Type: only the panel heading stays visible */
+.panel.type-collapsed>.panel-body {
+    display: none;
+}
+
+.panel.type-collapsed>.panel-heading {
+    border-radius: 4px;
 }
 
 @media only screen and (min-width: 770px) {

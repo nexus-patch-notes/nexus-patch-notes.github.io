@@ -28,18 +28,55 @@ function saveStates(states) {
     }
 }
 
-function toggleSection(category) {
-    document.querySelectorAll('.' + category + '-section').forEach(el => {
-        el.classList.toggle('hidden');
+// Returns the section elements that belong to the clicked header label: the
+// following siblings of its title that have the class "<category>-section",
+// up to the next title. Sections with the same name elsewhere are not included.
+function getSectionsOfLabel(label, category) {
+    const title = label.closest('.category-title, .subcategory-title');
+    if (!title) return [];
+
+    // A Category owns everything until the next Category, a Subcategory only
+    // until the next title of any kind.
+    const stopSelector = label.classList.contains('category-label')
+        ? '.category-title'
+        : '.category-title, .subcategory-title';
+    const sectionSelector = '.' + CSS.escape(category) + '-section';
+
+    const sections = [];
+    for (let el = title.nextElementSibling; el; el = el.nextElementSibling) {
+        if (el.matches(stopSelector)) break;
+        if (el.matches(sectionSelector)) sections.push(el);
+    }
+    return sections;
+}
+
+// Collapses or expands only the section of the clicked header. This is a
+// temporary, local change: it is not saved and it does not touch the settings menu.
+function toggleSection(category, label = window.event?.currentTarget) {
+    if (!label) return;
+
+    const sections = getSectionsOfLabel(label, category);
+    if (sections.length === 0) return;
+
+    const collapse = sections.some(el => !el.classList.contains('hidden'));
+    sections.forEach(el => el.classList.toggle('hidden', collapse));
+    label.classList.toggle('collapsed', collapse);
+}
+
+// Sets every section with this name to an explicit state and saves it. Used by
+// the settings menu, so it also overrides any local change made by clicking headers.
+function setSection(category, collapsed) {
+    const id = CSS.escape(category);
+    document.querySelectorAll('.' + id + '-section').forEach(el => {
+        el.classList.toggle('hidden', collapsed);
     });
 
-    document.querySelectorAll('.' + category + '-label').forEach(el => {
-        el.classList.toggle('collapsed');
+    document.querySelectorAll('.' + id + '-label').forEach(el => {
+        el.classList.toggle('collapsed', collapsed);
     });
 
-    const isCollapsed = document.querySelector('.' + category + '-section').classList.contains('hidden');
     const states = loadStates();
-    states[category] = isCollapsed ? 'collapsed' : 'expanded';
+    states[category] = collapsed ? 'collapsed' : 'expanded';
     saveStates(states);
 }
 

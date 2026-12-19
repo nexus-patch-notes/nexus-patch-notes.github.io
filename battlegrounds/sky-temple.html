@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=3.1" rel="stylesheet"/>
+        <link href="../style.css?v=3.2" rel="stylesheet"/>
         <title>
             Sky Temple · Nexus Patch Notes
         </title>
@@ -70,43 +70,43 @@
                 </div>
             </div>
             <div class="right-menu">
-                <div class="dropdown" id="patch-dropdown">
-                    <div class="dropdown-button">
-                        Patch Type
-                        <span class="dropdown-cursor">▼</span>
-                    </div>
-                    <div class="dropdown-content">
-                        <label>
-                            <input type="checkbox" value="alpha"/>
-                            Alpha
-                        </label>
-                        <label>
-                            <input type="checkbox" value="beta"/>
-                            Beta
-                        </label>
-                        <label>
-                            <input type="checkbox" value="ptr"/>
-                            PTR
-                        </label>
-                        <label>
-                            <input type="checkbox" value="hotfix"/>
-                            Hotfix
-                        </label>
-                        <label>
-                            <input type="checkbox" value="live"/>
-                            Live
-                        </label>
-                        <label>
-                            <input type="checkbox" value="revert"/>
-                            Revert
-                        </label>
-                    </div>
-                </div>
                 <div class="toggle-button">
                     <img alt="Visible" aria-hidden="true" class="svg hover toggle" height="30" onclick="toggleDetails()" src="../images/icons/layer.svg" width="30">
                         <img alt="Hidden" aria-hidden="true" class="svg hover toggle hidden" height="30" onclick="toggleDetails()" src="../images/icons/list.svg" width="30">
                         </img>
                     </img>
+                </div>
+                <div class="settings-menu" id="settings-menu">
+                    <button class="settings-button" title="Filter" type="button">
+                        <img alt="Filter" aria-hidden="true" class="svg hover" height="30" src="../images/icons/filter.svg" width="30"/>
+                    </button>
+                    <div class="settings-content" role="menu">
+                        <div aria-label="Subcategories" class="settings-group" role="group">
+                            <div class="settings-title">
+                                Subcategories
+                            </div>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="collection" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Collection
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="user-interface" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                User Interface
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="new-releases" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                New Releases
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="balance-updates" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Balance Updates
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="bug-fixes" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Bug Fixes
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -137,7 +137,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -190,7 +190,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -248,7 +248,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -307,7 +307,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -377,7 +377,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -445,7 +445,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -508,7 +508,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -579,7 +579,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -645,7 +645,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -705,7 +705,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -769,7 +769,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -833,7 +833,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                             </h3>
@@ -877,7 +877,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                             </h3>
@@ -921,7 +921,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -1003,7 +1003,7 @@
                     <div class="panel-body toggle" data-nosnippet="">
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -1090,7 +1090,7 @@
                         </div>
                         <div>
                             <h3 class="subcategory-title text-shadow">
-                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                             </h3>
@@ -1176,8 +1176,8 @@
     </script>
     <script defer="" src="../scripts/toggle-section.js">
     </script>
-    <script defer="" src="../scripts/toggle-details.js">
+    <script defer="" src="../scripts/settings-menu.js">
     </script>
-    <script defer="" src="../scripts/patch-type.js">
+    <script defer="" src="../scripts/toggle-details.js">
     </script>
 </html>

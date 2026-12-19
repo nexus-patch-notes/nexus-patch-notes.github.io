@@ -9,7 +9,7 @@
         <meta content="https://nexus-patch-notes.github.io" property="og:url"/>
         <meta content="website" property="og:type"/>
         <meta content="Nexus Patch Notes" property="og:site_name"/>
-        <link href="../style.css?v=3.1" rel="stylesheet"/>
+        <link href="../style.css?v=3.2" rel="stylesheet"/>
         <title>
             2025-09-02 PTR · Nexus Patch Notes
         </title>
@@ -58,6 +58,55 @@
                 </div>
             </div>
             <div class="right-menu">
+                <div class="settings-menu" id="settings-menu">
+                    <button class="settings-button" title="Filter" type="button">
+                        <img alt="Filter" aria-hidden="true" class="svg hover" height="30" src="../images/icons/filter.svg" width="30"/>
+                    </button>
+                    <div class="settings-content" role="menu">
+                        <div aria-label="Categories" class="settings-group" role="group">
+                            <div class="settings-title">
+                                Categories
+                            </div>
+                            <button aria-checked="true" class="settings-item" data-group="categories" data-id="general" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                General
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="categories" data-id="battlegrounds" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Battlegrounds
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="categories" data-id="heroes" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Heroes
+                            </button>
+                        </div>
+                        <div aria-label="Subcategories" class="settings-group" role="group">
+                            <div class="settings-title">
+                                Subcategories
+                            </div>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="collection" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Collection
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="user-interface" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                User Interface
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="new-releases" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                New Releases
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="balance-updates" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Balance Updates
+                            </button>
+                            <button aria-checked="true" class="settings-item" data-group="subcategories" data-id="bug-fixes" role="menuitemcheckbox" type="button">
+                                <span aria-hidden="true" class="settings-check"></span>
+                                Bug Fixes
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
         <div class="main-content">
@@ -88,12 +137,12 @@
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
-                            <span class="category-label general-label" onclick="toggleSection('general')">General</span>
+                            <span class="category-label general-label" onclick="toggleSection('general', this)">General</span>
                         </h1>
                         <div class="section-block general-section toggle">
                             <div>
                                 <h3 class="subcategory-title text-shadow">
-                                    <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                    <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                 </h3>
@@ -232,7 +281,7 @@
                             </div>
                             <div>
                                 <h3 class="subcategory-title text-shadow">
-                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                    <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                 </h3>
@@ -244,7 +293,7 @@
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
-                            <span class="category-label battlegrounds-label" onclick="toggleSection('battlegrounds')">Battlegrounds</span>
+                            <span class="category-label battlegrounds-label" onclick="toggleSection('battlegrounds', this)">Battlegrounds</span>
                         </h1>
                         <div class="section-block battlegrounds-section toggle">
                             <div class="section-label">
@@ -259,7 +308,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -300,7 +349,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -340,17 +389,18 @@
                         </div>
                         <div class="section-block battlegrounds-section toggle">
                             <div class="section-label">
-                                <img alt="Blackheart's Bay" class="icon-square" height="42" src="../images/battlegrounds/blackhearts-bay.png" width="42"/>
-                                <h2 class="subject-title text-shadow">
-                                    <a href="../battlegrounds/blackhearts-bay.html#patch2025-09-02">
-                                        Blackheart's Bay
-                                    </a>
-                                </h2>
+                                <img alt="Blackheart's Bay" class="icon-square" height="42" src="../images/battlegrounds/blackhearts-bay.png" width="42">
+                                    <h2 class="subject-title text-shadow">
+                                        <a href="../battlegrounds/blackhearts-bay.html#patch2025-09-02">
+                                            Blackheart's Bay
+                                        </a>
+                                    </h2>
+                                </img>
                             </div>
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -467,7 +517,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -517,7 +567,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -567,7 +617,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -617,7 +667,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -667,7 +717,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -767,7 +817,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -827,7 +877,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -911,7 +961,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -961,7 +1011,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -1011,7 +1061,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -1051,7 +1101,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -1111,7 +1161,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -1188,7 +1238,7 @@
                             </div>
                         </div>
                         <h1 class="category-title text-shadow">
-                            <span class="category-label heroes-label" onclick="toggleSection('heroes')">Heroes</span>
+                            <span class="category-label heroes-label" onclick="toggleSection('heroes', this)">Heroes</span>
                         </h1>
                         <div class="section-block heroes-section toggle">
                             <div class="section-label">
@@ -1202,7 +1252,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1242,7 +1292,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1319,7 +1369,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1359,7 +1409,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label user-interface-label" onclick="toggleSection('user-interface')">
+                                        <span class="subcategory-label user-interface-label" onclick="toggleSection('user-interface', this)">
         User Interface
     </span>
                                     </h3>
@@ -1392,7 +1442,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1467,7 +1517,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1524,7 +1574,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1593,7 +1643,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1639,7 +1689,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1699,7 +1749,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1759,7 +1809,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1833,7 +1883,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -1898,7 +1948,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1938,7 +1988,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -1978,7 +2028,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2048,7 +2098,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2151,7 +2201,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2238,7 +2288,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -2281,7 +2331,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2340,7 +2390,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2479,7 +2529,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2525,7 +2575,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2565,7 +2615,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2598,7 +2648,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -2631,7 +2681,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2677,7 +2727,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2734,7 +2784,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2774,7 +2824,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2831,7 +2881,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2914,7 +2964,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -2960,7 +3010,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3083,7 +3133,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3173,7 +3223,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3240,7 +3290,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3283,7 +3333,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3340,7 +3390,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3383,7 +3433,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3423,7 +3473,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3503,7 +3553,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3546,7 +3596,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3589,7 +3639,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3663,7 +3713,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -3696,7 +3746,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3767,7 +3817,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -3801,7 +3851,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3904,7 +3954,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -3951,7 +4001,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -3991,7 +4041,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4037,7 +4087,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4077,7 +4127,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4117,7 +4167,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -4174,7 +4224,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4232,7 +4282,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -4279,7 +4329,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4336,7 +4386,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates')">
+                                        <span class="subcategory-label balance-updates-label" onclick="toggleSection('balance-updates', this)">
         Balance Updates
     </span>
                                     </h3>
@@ -4386,7 +4436,7 @@
                                 </div>
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4445,7 +4495,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4485,7 +4535,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4511,7 +4561,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4557,7 +4607,7 @@
                             <div class="section-html">
                                 <div>
                                     <h3 class="subcategory-title text-shadow">
-                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes')">
+                                        <span class="subcategory-label bug-fixes-label" onclick="toggleSection('bug-fixes', this)">
         Bug Fixes
     </span>
                                     </h3>
@@ -4602,5 +4652,7 @@
     <script defer="" src="../scripts/back-to-top.js">
     </script>
     <script defer="" src="../scripts/toggle-section.js">
+    </script>
+    <script defer="" src="../scripts/settings-menu.js">
     </script>
 </html>
