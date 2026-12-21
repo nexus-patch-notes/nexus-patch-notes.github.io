@@ -522,7 +522,7 @@ td>.icon-circle {
     text-decoration: none;
 }
 
-.icon-square:not(.disabled):hover,
+.icon-square.interactive:hover,
 .icon-link:hover>.icon-wrap>.icon-square {
     border-color: var(--color-azure);
 }
