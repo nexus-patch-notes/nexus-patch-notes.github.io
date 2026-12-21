@@ -1035,8 +1035,8 @@ th .sort-icon {
 .settings-content {
     display: none;
     position: absolute;
-    top: calc(100% + 36px);
-    right: 0px;
+    top: calc(100% + 33px);
+    right: -10px;
     min-width: 155px;
     max-height: calc(100vh - 100px);
     overflow-y: auto;
@@ -1049,7 +1049,6 @@ th .sort-icon {
 
 .settings-menu.open .settings-content {
     display: block;
-    right: -14px;
 }
 
 .settings-group+.settings-group {
