@@ -130,8 +130,6 @@ hr {
     float: right !important;
 }
 
-/* Top-right corner of a patch panel: source icons, a dim separator (only when
-   there are source icons) and the navigation bar */
 .panel-tools {
     flex: none;
     display: flex;
@@ -145,20 +143,20 @@ hr {
     background: rgba(120, 220, 255, 0.25);
 }
 
-.patch-nav {
+.tools-block {
     display: flex;
     gap: 5px;
     white-space: nowrap;
     flex-direction: column;
-    font-size: 14px;
+    font-size: 15px;
     font-variant-caps: small-caps;
 }
 
-.patch-nav a {
+.tools-block a {
     text-decoration: none;
 }
 
-.patch-nav .turned-off {
+.tools-block .turned-off {
     cursor: default;
     color: var(--color-bluewood);
 }
