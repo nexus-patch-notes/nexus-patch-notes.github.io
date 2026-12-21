@@ -20,9 +20,10 @@
     list.dataset.loaded = "0";
 
     // Starts downloading a chunk (once) without adding it to the page.
-    function request(index) {
+    function request(index, highPriority = false) {
         if (!requests[index]) {
-            requests[index] = fetch(folder + "/" + names[index] + ".html").then((response) => {
+            const options = highPriority ? { priority: "high" } : undefined;
+            requests[index] = fetch(folder + "/" + names[index] + ".html", options).then((response) => {
                 if (!response.ok) throw new Error(response.status);
                 return response.text();
             });
@@ -101,15 +102,61 @@
         }
     }
 
+    // The layout can still change after the browser has scrolled to a permalink:
+    // the saved settings hide or collapse patches and sections above the target, and
+    // chunks arrive later. So the page scrolls to the target again after those
+    // changes, until the visitor scrolls by themselves.
+    let visitorScrolled = false;
+    ["wheel", "touchstart", "keydown", "mousedown"].forEach((type) => {
+        window.addEventListener(
+            type,
+            () => {
+                visitorScrolled = true;
+            },
+            { once: true, passive: true }
+        );
+    });
+
+    function alignToHash() {
+        if (visitorScrolled || !location.hash) return;
+
+        let id;
+        try {
+            id = decodeURIComponent(location.hash.slice(1));
+        } catch (error) {
+            return; // Malformed link
+        }
+        const target = id && document.getElementById(id);
+        if (target) target.scrollIntoView();
+    }
+
+    // Waits until the other scripts have applied their changes to the page.
+    function scheduleAlignToHash() {
+        requestAnimationFrame(() => requestAnimationFrame(alignToHash));
+    }
+
+    document.addEventListener("DOMContentLoaded", scheduleAlignToHash);
+    window.addEventListener("load", scheduleAlignToHash);
+
     // Permalinks such as #patch2024-01-01 may point to a panel that is not loaded yet.
     async function goToHash() {
         const id = decodeURIComponent(location.hash.slice(1));
         if (!id || document.getElementById(id) || !(id in chunkOf)) return;
 
-        await loadUpTo(names.indexOf(chunkOf[id]) + 1);
+        // Chunks are added in order, so the ones before the patch are needed too. They
+        // are all requested right now, the chunk with the patch first, instead of one
+        // after the other, which is much faster.
+        const targetIndex = names.indexOf(chunkOf[id]);
+        request(targetIndex, true).catch(() => {});
+        for (let index = next - 1; index < targetIndex; index++) {
+            request(index).catch(() => {});
+        }
+
+        await loadUpTo(targetIndex + 1);
 
         const target = document.getElementById(id);
         if (target) target.scrollIntoView();
+        scheduleAlignToHash();
     }
 
     // In-page search only sees what is loaded, so everything has to be in the

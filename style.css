@@ -1,6 +1,6 @@
 :root {
-    --legend-marker-content: "·";
-    --legend-marker-font-size: 36px;
+    --legend-marker-content: "•";
+    --legend-marker-font-size: 20px;
     --color-azure: #0090ff;
     --color-ceramic: #11253D;
     --color-bluewood: #2F465D;
@@ -44,7 +44,7 @@ blockquote {
 .text-header {
     display: flex;
     align-items: last baseline;
-    gap: 4px;
+    gap: 5px;
     font-size: 18px;
     margin: 0;
     font-weight: bold;
@@ -87,10 +87,6 @@ ol {
     height: 59px;
 }
 
-.panel-heading span {
-    font-variant-caps: small-caps;
-}
-
 .panel-heading:has(+ .panel-body) {
     border-radius: 4px 4px 0 0;
 }
@@ -102,7 +98,7 @@ ol {
 .patch-info {
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
 }
 
 .patch-notes,
@@ -134,8 +130,37 @@ hr {
     float: right !important;
 }
 
-.patch-icon {
-    margin-right: 6px;
+/* Top-right corner of a patch panel: source icons, a dim separator (only when
+   there are source icons) and the navigation bar */
+.panel-tools {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tools-separator {
+    width: 1px;
+    height: 24px;
+    background: rgba(120, 220, 255, 0.25);
+}
+
+.patch-nav {
+    display: flex;
+    gap: 5px;
+    white-space: nowrap;
+    flex-direction: column;
+    font-size: 14px;
+    font-variant-caps: small-caps;
+}
+
+.patch-nav a {
+    text-decoration: none;
+}
+
+.patch-nav .turned-off {
+    cursor: default;
+    color: var(--color-bluewood);
 }
 
 .permalink {
@@ -543,12 +568,12 @@ td>.icon-circle {
 
 .legend {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     float: right;
     margin-top: -12px;
     margin-right: -10px;
     padding: 4px;
-    gap: 12px;
+    gap: 5px;
 }
 
 .legend * {
@@ -556,29 +581,34 @@ td>.icon-circle {
     flex-direction: row;
     align-items: center;
     justify-content: right;
-    gap: 2px;
+    gap: 5px;
 }
 
-.legend>*>.legend-label::before {
+.legend>*>.legend-label {
+    color: white;
+}
+
+.legend>*>.legend-label::after {
     content: var(--legend-marker-content);
     font-size: var(--legend-marker-font-size);
-    margin-bottom: -3px;
+    margin-bottom: -2px;
 }
 
-.legend>div {
-    scroll-margin-top: 152px;
+.legend>.undocumented>.legend-label::after {
+    color: var(--color-blizzard);
 }
 
-.legend.interactive>.undocumented:hover {
-    color: var(--color-azure);
-}
-
-.legend.interactive>.reverted:hover {
+.legend>.ptr-to-live>.legend-label::after {
     color: var(--color-orange);
 }
 
-.legend.interactive>.ptr-to-live:hover {
-    color: var(--color-blaze);
+.legend>.reverted>.legend-label::after {
+    color: var(--color-yellow);
+}
+
+
+.legend>div {
+    scroll-margin-top: 152px;
 }
 
 details:not(open) summary::after {
@@ -696,7 +726,8 @@ details.ptr-to-live>summary:hover {
 
 /* Chevron (points down when expanded, right when collapsed) */
 .category-title>.category-label::after,
-.subcategory-title>.subcategory-label::after {
+.subcategory-title>.subcategory-label::after,
+.patch-toggle::after {
     content: "";
     flex: none;
     width: 0.4em;
@@ -705,11 +736,70 @@ details.ptr-to-live>summary:hover {
     border-bottom: 2px solid currentColor;
     transform: translateY(-0.12em) rotate(45deg);
     transition: transform 0.2s ease;
+    margin-right: 4px;
 }
 
 .category-title>.category-label.collapsed::after,
-.subcategory-title>.subcategory-label.collapsed::after {
+.subcategory-title>.subcategory-label.collapsed::after,
+.panel.type-collapsed .patch-toggle::after {
     transform: translateX(-0.1em) rotate(-45deg);
+}
+
+/* Patch icon and title, side by side. Both collapse or expand the patch. */
+.patch-heading {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: max-content;
+}
+
+.patch-heading>h4 {
+    margin: 0;
+    font-variant-caps: small-caps;
+}
+
+.patch-icon {
+    display: flex;
+}
+
+.patch-icon[onclick] {
+    cursor: pointer;
+}
+
+/* Patch title that collapses or expands its patch */
+.patch-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0;
+    border: none;
+    background: none;
+    font: inherit;
+    font-variant-caps: small-caps;
+    color: white;
+    text-shadow: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.patch-toggle.interactive {
+    color: var(--color-cyan)
+}
+
+/* Hovering the icon or the title highlights both */
+.patch-heading:hover .patch-toggle {
+    color: var(--color-azure);
+}
+
+/* Nothing to collapse, or details hidden with the layers icon: plain icon and title */
+.panel:not(:has(> .panel-body)) .patch-heading,
+.panel-heading:has(+ .panel-body.toggle.hidden) .patch-heading {
+    pointer-events: none;
+}
+
+.panel:not(:has(> .panel-body)) .patch-toggle::after,
+.panel-heading:has(+ .panel-body.toggle.hidden) .patch-toggle::after {
+    display: none;
 }
 
 .arrow {
@@ -743,16 +833,11 @@ footer {
 
 .warning.checkbox {
     color: var(--color-orange);
-}
-
-.main-content>*>.warning.checkbox {
-    padding-top: 16px;
-    padding-bottom: 16px;
-}
-
-.main-content>.warning.checkbox {
-    padding-top: 8px;
-    padding-bottom: 16px;
+    background-color: var(--color-ceramic);
+    border: 2px solid var(--color-bluewood);
+    border-radius: 5px;
+    padding: 21px;
+    margin: auto;
 }
 
 .unselectable {
@@ -904,6 +989,7 @@ th .sort-icon {
 
 .link-card.interactive:hover>.svg,
 .patch-card.interactive:hover>.svg,
+.patch-heading:hover .patch-icon>.svg,
 .svg.hover:hover {
     filter: /* Change SVG from black to #0090ff */
         invert(35%)
@@ -932,32 +1018,6 @@ th .sort-icon {
     margin: 5px 0;
     background: #f0f0f0;
     border-radius: 6px;
-}
-
-input[type="checkbox"] {
-    appearance: none;
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    display: inline-grid;
-    place-content: center;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    color: white;
-    background: #ff4d4d;
-}
-
-input[type="checkbox"]::before {
-    content: "✗";
-}
-
-input[type="checkbox"]:checked {
-    background: var(--color-azure);
-}
-
-input[type="checkbox"]:checked::before {
-    content: "✓";
 }
 
 .settings-menu {
@@ -1038,6 +1098,7 @@ input[type="checkbox"]:checked::before {
     font-weight: bold;
     color: white;
     background: #ff4d4d;
+    text-shadow: -1px 0 #00000010, 1px 0 #00000010, 0 -1px #00000010, 0 1px #00000010;
 }
 
 .settings-check::before {
@@ -1072,12 +1133,68 @@ input[type="checkbox"]:checked::before {
     display: none;
 }
 
+/* A hidden patch that is opened with a link is shown, marked with a red circle */
+.panel.type-hidden.type-revealed {
+    display: block;
+}
+
+/* .panel-patch has content-visibility: auto, which clips everything that sticks out of
+   the panel (paint containment). A revealed panel needs its corner badge to show. */
+.panel.type-revealed {
+    position: relative;
+    content-visibility: visible;
+}
+
+.hidden-badge {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    transform: translate(50%, -50%);
+    cursor: help;
+}
+
+.panel.patch-pinned {
+    position: relative;
+    content-visibility: visible;
+}
+
+.pinned-badge {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    transform: translate(50%, -50%);
+    display: inline-grid;
+    place-content: center;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    color: white;
+    background: var(--color-orange);
+    cursor: help;
+    vertical-align: 5px;
+}
+
+.pinned-badge img {
+    filter: brightness(0) invert(1);
+    transform: rotate(45deg);
+    filter: brightness(0) invert(1)
+        drop-shadow(-1px 0 #00000010)
+        drop-shadow(1px 0 #00000010)
+        drop-shadow(0 -1px #00000010)
+        drop-shadow(0 1px #00000010);
+}
+
 .warning.checkbox {
     display: none;
+    margin-bottom: 12px;
 }
 
 .warning.checkbox.visible {
     display: block;
+}
+
+.warning.checkbox.loading-patches {
+    color: white;
 }
 
 /* Collapsed Patch Type: only the panel heading stays visible */
@@ -1320,9 +1437,11 @@ td>.tooltip-text {
 .legend-markers {
     position: absolute;
     bottom: -6px;
+    padding-bottom: 2px;
     left: 2px;
     width: 42px;
     display: flex;
+    gap: 1px;
     flex-direction: row;
     justify-content: center;
     font-size: var(--legend-marker-font-size);

@@ -28,6 +28,11 @@ function saveStates(states) {
     }
 }
 
+// Tooltip of a Category or Subcategory label: what a click does at the moment.
+function updateLabelTitle(label) {
+    label.title = label.classList.contains('collapsed') ? 'Expand' : 'Collapse';
+}
+
 // Returns the section elements that belong to the clicked header label: the
 // following siblings of its title that have the class "<category>-section",
 // up to the next title. Sections with the same name elsewhere are not included.
@@ -61,6 +66,7 @@ function toggleSection(category, label = window.event?.currentTarget) {
     const collapse = sections.some(el => !el.classList.contains('hidden'));
     sections.forEach(el => el.classList.toggle('hidden', collapse));
     label.classList.toggle('collapsed', collapse);
+    updateLabelTitle(label);
 }
 
 // Sets every section with this name to an explicit state and saves it. Used by
@@ -73,6 +79,7 @@ function setSection(category, collapsed) {
 
     document.querySelectorAll('.' + id + '-label').forEach(el => {
         el.classList.toggle('collapsed', collapsed);
+        updateLabelTitle(el);
     });
 
     const states = loadStates();
@@ -94,6 +101,9 @@ function restoreSectionStates(root = document) {
             el.classList.add('collapsed');
         });
     });
+
+    // Every label gets its tooltip, also the expanded ones
+    root.querySelectorAll('.category-label, .subcategory-label').forEach(updateLabelTitle);
 }
 
 document.addEventListener('DOMContentLoaded', () => restoreSectionStates());
