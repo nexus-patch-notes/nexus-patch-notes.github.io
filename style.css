@@ -642,7 +642,17 @@ details.ptr-to-live>summary:hover {
 
 .panel-patch {
     content-visibility: auto;
-    contain-intrinsic-size: auto 900px;
+    contain-intrinsic-size: auto 500px;
+}
+
+@media (max-width: 720px) {
+    .panel-patch {
+        contain-intrinsic-size: auto 700px;
+    }
+}
+
+.panel-patch.render-always {
+    content-visibility: visible;
 }
 
 .panel-body .undocumented {
