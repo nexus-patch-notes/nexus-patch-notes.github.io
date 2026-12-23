@@ -763,7 +763,6 @@ details.ptr-to-live>summary:hover {
 
 .patch-heading>h4 {
     margin: 0;
-    font-variant-caps: small-caps;
 }
 
 .patch-icon {
@@ -783,7 +782,6 @@ details.ptr-to-live>summary:hover {
     border: none;
     background: none;
     font: inherit;
-    font-variant-caps: small-caps;
     color: white;
     text-shadow: inherit;
     text-align: left;
