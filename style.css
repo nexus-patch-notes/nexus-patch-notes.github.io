@@ -790,13 +790,12 @@ details.ptr-to-live>summary:hover {
     cursor: pointer;
 }
 
-.patch-toggle.interactive {
-    color: var(--color-cyan)
+.patch-heading * {
+    color: white;
 }
 
-/* Hovering the icon or the title highlights both */
-.patch-heading:hover .patch-toggle {
-    color: var(--color-azure);
+.patch-heading:hover>*>button{
+    color: #bbbbbb;
 }
 
 /* Nothing to collapse, or details hidden with the layers icon: plain icon and title */
@@ -984,11 +983,83 @@ th .sort-icon {
         contrast(91%);
 }
 
+.alpha .svg {
+    filter: /* Change SVG from black to #cc99ff */
+        brightness(0)
+        saturate(100%)
+        invert(66%)
+        sepia(27%)
+        saturate(1601%)
+        hue-rotate(211deg)
+        brightness(102%)
+        contrast(104%);
+}
+
+.beta .svg {
+    filter: /* Change SVG from black to #ff6666 */
+        brightness(0)
+        saturate(100%)
+        invert(67%)
+        sepia(86%)
+        saturate(4128%)
+        hue-rotate(324deg)
+        brightness(108%)
+        contrast(104%);
+}
+
+.ptr .svg {
+    filter: /* Change SVG from black to #ff9966 */
+        brightness(0)
+        saturate(100%)
+        invert(80%)
+        sepia(30%)
+        saturate(2894%)
+        hue-rotate(314deg)
+        brightness(101%)
+        contrast(108%);
+}
+
+.live .svg {
+    filter: /* Change SVG from black to #99ccff */
+        brightness(0)
+        saturate(100%)
+        invert(74%)
+        sepia(24%)
+        saturate(845%)
+        hue-rotate(182deg)
+        brightness(101%)
+        contrast(102%);
+}
+
+.hotfix .svg {
+    filter: /* Change SVG from black to #99ffbb */
+        brightness(0)
+        saturate(100%)
+        invert(90%)
+        sepia(7%)
+        saturate(2164%)
+        hue-rotate(75deg)
+        brightness(104%)
+        contrast(101%);
+}
+
+.revert .svg {
+    filter: /* Change SVG from black to #ffee99 */
+        brightness(0)
+        saturate(100%)
+        invert(98%)
+        sepia(90%)
+        saturate(851%)
+        hue-rotate(317deg)
+        brightness(106%)
+        contrast(101%);
+}
+
 .svg.unavailable {
     width: 28px;
     height: 28px;
     padding: 1px;
-    filter: brightness(0) invert(1);
+    /* filter: brightness(0) invert(1); */
 }
 
 .permalink>.svg {
@@ -997,7 +1068,6 @@ th .sort-icon {
 
 .link-card.interactive:hover>.svg,
 .patch-card.interactive:hover>.svg,
-.patch-heading:hover .patch-icon>.svg,
 .svg.hover:hover {
     filter: /* Change SVG from black to #0090ff */
         invert(35%)
