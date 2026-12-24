@@ -122,6 +122,7 @@ hr {
 .svg {
     vertical-align: text-bottom;
     width: 30px;
+    height: 30px;
 }
 
 .source-bar {
@@ -156,9 +157,69 @@ hr {
     text-decoration: none;
 }
 
-.tools-block .turned-off {
+.tools-block>.turned-off {
     cursor: default;
     color: var(--color-bluewood);
+}
+
+.tools-block>*{
+    display: flex;
+    gap: 3px;
+}
+
+.tools-block>*>::before {
+    padding-top: 4px;
+    filter: /* Change SVG from black to #78dcff */
+        invert(80%)
+        sepia(8%)
+        saturate(7468%)
+        hue-rotate(175deg)
+        brightness(108%)
+        contrast(107%);
+}
+
+.tools-block>.turned-off::before {
+    filter: /* Change SVG from black to #2f465d */
+        brightness(0)
+        saturate(100%)
+        invert(23%)
+        sepia(31%)
+        saturate(601%)
+        hue-rotate(169deg)
+        brightness(100%)
+        contrast(95%);
+}
+
+.tools-block>*:not(.turned-off):hover {
+    color: var(--color-azure);
+}
+
+.tools-block>:not(.turned-off):hover::before {
+    filter: /* Change SVG from black to #0090ff */
+        invert(35%)
+        sepia(96%)
+        saturate(2181%)
+        hue-rotate(189deg)
+        brightness(105%)
+        contrast(105%);
+}
+
+.external-link::before {
+    padding-top: 1px;
+    width: 11px;
+    height: 11px;
+    content: url("images/icons/external-link.svg");
+    filter: /* Change SVG from black to #78dcff */
+        invert(80%)
+        sepia(8%)
+        saturate(7468%)
+        hue-rotate(175deg)
+        brightness(108%)
+        contrast(107%);
+}
+
+.internal-link::before {
+    content: "»"
 }
 
 .permalink {
@@ -1053,19 +1114,11 @@ th .sort-icon {
         contrast(101%);
 }
 
-.svg.unavailable {
-    width: 28px;
-    height: 28px;
-    padding: 1px;
-    /* filter: brightness(0) invert(1); */
-}
-
 .permalink>.svg {
     width: 20px;
 }
 
-.link-card.interactive:hover>.svg,
-.patch-card.interactive:hover>.svg,
+.link-card.interactive:hover>.svg:hover,
 .svg.hover:hover {
     filter: /* Change SVG from black to #0090ff */
         invert(35%)
