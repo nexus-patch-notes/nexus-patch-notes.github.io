@@ -135,7 +135,7 @@ hr {
     flex: none;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
 }
 
 .tools-separator {
@@ -146,10 +146,10 @@ hr {
 
 .tools-block {
     display: flex;
-    gap: 5px;
+    gap: 6px;
     white-space: nowrap;
     flex-direction: column;
-    font-size: 15px;
+    font-size: 16px;
     font-variant-caps: small-caps;
 }
 
@@ -206,8 +206,7 @@ hr {
 
 .external-link::before {
     padding-top: 1px;
-    width: 11px;
-    height: 11px;
+    width: 0.75rem;
     content: url("images/icons/external-link.svg");
     filter: /* Change SVG from black to #78dcff */
         invert(80%)
