@@ -15,11 +15,6 @@
     --color-black-transparent: rgba(255, 255, 255, 0.2);
 }
 
-.panel-body,
-.patch-notes {
-    font-size: 14px;
-}
-
 blockquote {
     line-height: 1.75;
     font-style: normal;
@@ -45,17 +40,21 @@ blockquote {
     display: flex;
     align-items: last baseline;
     gap: 5px;
-    font-size: 18px;
+    font-size: 1.2rem;
     margin: 0;
     font-weight: bold;
 }
 
+.text-header>small {
+    font-size: 1rem;
+}
+
 h1 {
-    font-size: 1.3em;
+    font-size: 1.3rem;
 }
 
 h2 {
-    font-size: 1.2em;
+    font-size: 1.2rem;
 }
 
 ul {
@@ -149,7 +148,6 @@ hr {
     gap: 6px;
     white-space: nowrap;
     flex-direction: column;
-    font-size: 16px;
     font-variant-caps: small-caps;
 }
 
@@ -241,6 +239,7 @@ a:active {
 body {
     color: white;
     background-color: var(--color-elephant);
+    font-size: 1rem;
     font-family: 'Open Sans Condensed', sans-serif;
     display: flex;
     flex-direction: column;
@@ -261,13 +260,13 @@ body {
 
 .heroes-list,
 .battlegrounds-list {
-    width: min(95vw, 928px);
+    width: min(95vw, 1040px);
     margin-left: auto;
     margin-right: auto;
 }
 
 .main-content {
-    width: min(95vw, 958px);
+    width: min(95vw, 1070px);
     margin-left: auto;
     margin-right: auto;
 }
@@ -341,8 +340,8 @@ body {
 
 .tabs>.tab>label {
     display: block;
-    padding: 10px 10px;
-    font-size: 18px;
+    padding: 10px 6px;
+    font-size: 1.3rem;
     font-weight: bold;
     position: relative;
 }
@@ -364,8 +363,8 @@ body {
 }
 
 .input-box {
+    font-size: 1rem;
     width: calc(100% - 20px - 20px - 2 * 2px - 6px); /* 100% - padding-left - padding-right - 2 * border-width - manual-fix */
-    font-size: 16px;
     height: 18px;
     padding: 8px 12px 8px 34px;
     border: 2px solid var(--color-azure);
@@ -467,7 +466,7 @@ body {
 .toggle-button .header,
 .links-table tr.header {
     background: none !important;
-    font-size: 18px;
+    font-size: 1.1rem;
     font-weight: bold;
     color: var(--color-cyan);
     cursor: pointer;
@@ -571,7 +570,7 @@ td>.icon-circle {
 
 .icon-label {
     font-weight: bold;
-    width: 91px;
+    width: 115px;
     color: var(--color-cyan);
 }
 
@@ -764,7 +763,7 @@ details.ptr-to-live>summary:hover {
 }
 
 .subcategory-title {
-    font-size: medium;
+    font-size: 1.1rem;
 }
 
 .category-title>.category-label,
@@ -888,7 +887,7 @@ details.ptr-to-live>summary:hover {
 
 .warning,
 footer {
-    font-size: 14px;
+    font-size: 0.9rem;
     text-align: center;
 }
 
@@ -995,6 +994,8 @@ th .sort-icon {
     align-items: center;
     gap: 5px;
     width: max-content;
+    font-size: 1.1rem;
+    font-weight: bold;
     font-variant-caps: small-caps;
     text-decoration: none;
     color: rgb(255, 255, 255);
@@ -1010,7 +1011,7 @@ th .sort-icon {
     color: var(--color-azure);
 }
 
-.link-card.interactive>h4 {
+.link-card.interactive>span {
     display: none;
 }
 
@@ -1221,7 +1222,6 @@ th .sort-icon {
     width: 18px;
     height: 18px;
     border-radius: 50%;
-    font-size: 16px;
     font-weight: bold;
     color: white;
     background: #ff4d4d;
@@ -1334,7 +1334,7 @@ th .sort-icon {
 }
 
 @media only screen and (min-width: 770px) {
-    .link-card.interactive>img:hover+h4 {
+    .link-card.interactive>img:hover+span {
         display: block;
     }
 }
@@ -1460,8 +1460,8 @@ th .sort-icon {
     padding: 8px;
     z-index: 1;
     text-shadow: none;
+    font-size: 0.9rem;
     font-weight: normal;
-    font-size: 14px;
     font-variant-caps: normal;
 }
 
@@ -1517,7 +1517,7 @@ td>.tooltip-text {
     margin-left: 5px;
     padding: 1px 3px 1px 2px;
     border-radius: 5px;
-    font-size: 13px;
+    font-size: 0.9rem;
     background-color: var(--color-ceramic);
 }
 
@@ -1620,12 +1620,12 @@ a:hover {
     gap: 4px;
 }
 
-.modal>.content h1 {
+.modal>.content h2 {
     font-variant-caps: small-caps;
     margin: 0;
 }
 
-.modal>.content h2 {
+.modal>.content h3 {
     color: var(--color-azure);
 }
 
@@ -1634,9 +1634,8 @@ a:hover {
     margin: 196px 16px auto 16px;
     padding: 25px 20px 5px 20px;
     border: 2px solid var(--color-bluewood);
-    width: min(100vw, 475px);
+    width: min(100vw, 540px);
     border-radius: 4px;
-    font-size: 14px;
 }
 
 .modal>.content>p {
@@ -1644,10 +1643,10 @@ a:hover {
 }
 
 .modal>.content>.close {
-    margin-top: -15px;
+    margin-top: -18px;
     color: var(--color-cyan);
     float: right;
-    font-size: 36px;
+    font-size: 42px;
     font-weight: bold;
 }
 
