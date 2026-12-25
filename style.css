@@ -1,6 +1,15 @@
 :root {
+    --font-size-1: 1.25rem; /* H1, Page Name, Tab Name, Patch Name */
+    --font-size-2: 1.1875rem; /* H2, Text Header */
+    --font-size-3: 1.0625rem; /* H3 */
+    --font-size-4: 0.9375rem; /* Body, Version Number, Tooltip, Footer */
+    --font-size-5: 0.875rem; /* Map Rotation: Added/Removed */
+
+    font-size: var(--font-size-4);
+
     --legend-marker-content: "•";
     --legend-marker-font-size: 20px;
+
     --color-azure: #0090ff;
     --color-ceramic: #11253D;
     --color-bluewood: #2F465D;
@@ -12,6 +21,7 @@
     --color-blaze: #ff6600;
     --color-orange: #ff9900;
     --color-yellow: #ffd700;
+
     --color-black-transparent: rgba(255, 255, 255, 0.2);
 }
 
@@ -40,21 +50,25 @@ blockquote {
     display: flex;
     align-items: last baseline;
     gap: 5px;
-    font-size: 1.2rem;
+    font-size: var(--font-size-1);
     margin: 0;
     font-weight: bold;
 }
 
 .text-header>small {
-    font-size: 1rem;
+    font-size: var(--font-size-4);
 }
 
 h1 {
-    font-size: 1.3rem;
+    font-size: var(--font-size-1);
 }
 
 h2 {
-    font-size: 1.2rem;
+    font-size: var(--font-size-2);
+}
+
+h3 {
+    font-size: var(--font-size-3);
 }
 
 ul {
@@ -134,7 +148,8 @@ hr {
     flex: none;
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 8px;
+    font-size: 16px;
 }
 
 .tools-separator {
@@ -220,7 +235,7 @@ hr {
 }
 
 .permalink {
-    margin-left: 2px;
+    padding-top: 1px;
 }
 
 a:active {
@@ -239,18 +254,11 @@ a:active {
 body {
     color: white;
     background-color: var(--color-elephant);
-    font-size: 0.95rem;
     font-family: 'Open Sans Condensed', sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
     margin: 0px;
-}
-
-@media only screen and (max-width: 720px) {
-    body {
-        font-size: 1rem;
-    }
 }
 
 .main-content {
@@ -313,7 +321,7 @@ body {
     display: flex;
     align-items: center;
     gap: 6px;
-    margin-left: 34px;
+    margin-left: 14px;
 }
 
 .center-menu {
@@ -326,7 +334,7 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin-right: 34px;
+    margin-right: 14px;
 }
 
 .tabs {
@@ -346,8 +354,8 @@ body {
 
 .tabs>.tab>label {
     display: block;
-    padding: 10px 6px;
-    font-size: 1.3rem;
+    padding: 0px 6px;
+    font-size: var(--font-size-1);
     font-weight: bold;
     position: relative;
 }
@@ -389,6 +397,7 @@ body {
     border-spacing: 0px;
     text-align: left;
     margin-bottom: 16px;
+    font-size: var(--font-size-3);
 }
 
 #HeroesTable .column1 {
@@ -472,7 +481,7 @@ body {
 .toggle-button .header,
 .links-table tr.header {
     background: none !important;
-    font-size: 1.1rem;
+    font-size: var(--font-size-2);
     font-weight: bold;
     color: var(--color-cyan);
     cursor: pointer;
@@ -549,6 +558,7 @@ td>.icon-circle {
 
 .subject-title {
     position: relative;
+    font-size: var(--font-size-3);
     line-height: calc(30px + 2px);
     background-image: linear-gradient(to right, var(--color-bluewood) , transparent);
     padding-left: 6px;
@@ -768,10 +778,6 @@ details.ptr-to-live>summary:hover {
     color:var(--color-azure);
 }
 
-.subcategory-title {
-    font-size: 1.1rem;
-}
-
 .category-title>.category-label,
 .subcategory-title>.subcategory-label {
     display: inline-flex;
@@ -824,10 +830,6 @@ details.ptr-to-live>summary:hover {
     align-items: center;
     gap: 5px;
     width: max-content;
-}
-
-.patch-heading>h4 {
-    margin: 0;
 }
 
 .patch-icon {
@@ -893,7 +895,7 @@ details.ptr-to-live>summary:hover {
 
 .warning,
 footer {
-    font-size: 0.9rem;
+    font-size: var(--font-size-4);
     text-align: center;
 }
 
@@ -1000,7 +1002,7 @@ th .sort-icon {
     align-items: center;
     gap: 5px;
     width: max-content;
-    font-size: 1.1rem;
+    font-size: var(--font-size-3);
     font-weight: bold;
     font-variant-caps: small-caps;
     text-decoration: none;
@@ -1466,7 +1468,7 @@ th .sort-icon {
     padding: 8px;
     z-index: 1;
     text-shadow: none;
-    font-size: 0.9rem;
+    font-size: var(--font-size-4);
     font-weight: normal;
     font-variant-caps: normal;
 }
@@ -1523,7 +1525,7 @@ td>.tooltip-text {
     margin-left: 5px;
     padding: 1px 3px 1px 2px;
     border-radius: 5px;
-    font-size: 0.9rem;
+    font-size: var(--font-size-5);
     background-color: var(--color-ceramic);
 }
 
