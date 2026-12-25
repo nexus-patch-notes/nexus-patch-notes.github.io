@@ -239,12 +239,18 @@ a:active {
 body {
     color: white;
     background-color: var(--color-elephant);
-    font-size: 1rem;
+    font-size: 15px;
     font-family: 'Open Sans Condensed', sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
     margin: 0px;
+}
+
+@media only screen and (max-width: 720px) {
+    body {
+        font-size: 17px;
+    }
 }
 
 .main-content {
@@ -260,13 +266,13 @@ body {
 
 .heroes-list,
 .battlegrounds-list {
-    width: min(95vw, 1040px);
+    width: min(95vw, 940px);
     margin-left: auto;
     margin-right: auto;
 }
 
 .main-content {
-    width: min(95vw, 1070px);
+    width: min(95vw, 970px);
     margin-left: auto;
     margin-right: auto;
 }
@@ -570,7 +576,7 @@ td>.icon-circle {
 
 .icon-label {
     font-weight: bold;
-    width: 115px;
+    width: 100px;
     color: var(--color-cyan);
 }
 
