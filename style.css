@@ -239,7 +239,7 @@ a:active {
 body {
     color: white;
     background-color: var(--color-elephant);
-    font-size: 15px;
+    font-size: 0.95rem;
     font-family: 'Open Sans Condensed', sans-serif;
     display: flex;
     flex-direction: column;
@@ -249,7 +249,7 @@ body {
 
 @media only screen and (max-width: 720px) {
     body {
-        font-size: 17px;
+        font-size: 1rem;
     }
 }
 
