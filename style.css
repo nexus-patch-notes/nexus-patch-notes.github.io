@@ -1572,7 +1572,7 @@ td>.tooltip-text {
 .legend-markers {
     position: absolute;
     bottom: -6px;
-    padding-bottom: 2px;
+    padding-bottom: 0px;
     left: 2px;
     width: 42px;
     display: flex;
