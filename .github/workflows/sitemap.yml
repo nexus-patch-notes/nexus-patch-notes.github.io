@@ -1,0 +1,48 @@
+name: Update sitemap
+on:
+  push:
+    branches-ignore: [gh-pages-preview]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: sitemap
+jobs:
+  sitemap:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build sitemap.xml
+        run: |
+          python3 - <<'PY'
+          import re, subprocess
+          from urllib.parse import quote
+          from xml.sax.saxutils import escape
+          base = 'https://nexus-patch-notes.github.io/'
+          files = subprocess.check_output(['git', 'ls-files', '-z', '*.html'], text=True).split('\0')
+          urls = []
+          for p in filter(None, files):
+              html = open(p, encoding='utf-8', errors='ignore').read()
+              if p == '404.html' or re.search(r'<meta[^>]+noindex', html, re.I):
+                  continue
+              if p == 'index.html' or p.endswith('/index.html'):
+                  p = p[:-len('index.html')]
+              urls.append(base + quote(p))
+          with open('sitemap.xml', 'w') as out:
+              out.write('<?xml version="1.0" encoding="UTF-8"?>\n')
+              out.write('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+              out.writelines(f'  <url><loc>{escape(u)}</loc></url>\n' for u in sorted(urls))
+              out.write('</urlset>\n')
+          PY
+      - name: Commit and publish if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add sitemap.xml
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update sitemap'
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
