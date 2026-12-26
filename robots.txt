@@ -1,2 +1,3 @@
 user-agent: Google-Extended
 disallow: /
+Sitemap: https://nexus-patch-notes.github.io/sitemap.xml
