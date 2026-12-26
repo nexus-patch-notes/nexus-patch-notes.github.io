@@ -24,7 +24,9 @@ jobs:
           urls = []
           for p in filter(None, files):
               html = open(p, encoding='utf-8', errors='ignore').read()
-              if p == '404.html' or re.search(r'<meta[^>]+noindex', html, re.I):
+              if p == '404.html' or p.startswith('chunks/') or '<html' not in html.lower():
+                  continue
+              if re.search(r'<meta[^>]+noindex', html, re.I):
                   continue
               if p == 'index.html' or p.endswith('/index.html'):
                   p = p[:-len('index.html')]
