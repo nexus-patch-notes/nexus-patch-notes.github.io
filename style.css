@@ -1050,6 +1050,7 @@ th .sort-icon {
         contrast(91%);
 }
 
+.storm-league.svg,
 .alpha .svg {
     filter: /* Change SVG from black to #cc99ff */
         brightness(0)
@@ -1098,6 +1099,7 @@ th .sort-icon {
         contrast(102%);
 }
 
+.quick-match.svg,
 .hotfix .svg {
     filter: /* Change SVG from black to #99ffbb */
         brightness(0)
